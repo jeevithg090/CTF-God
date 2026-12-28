@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-mcp = ["mcp[cli]>=1.2,<2"]          # mcp 2.x renamed FastMCP
+mcp = ["mcp[cli]>=1.2,<3"]          # mcp 2.x renamed FastMCP
 
 [project.scripts]
 ctf-brain = "ctf_brain.cli:main"
