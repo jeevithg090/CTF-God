@@ -1,0 +1,3041 @@
+{
+  "total": 88661,
+  "categories": {
+    "uncategorized": {
+      "count": 39240,
+      "top_events": [
+        [
+          "team",
+          5683
+        ],
+        [
+          "UNbreakable International 2025- Team Phase",
+          714
+        ],
+        [
+          "Team Matrix",
+          665
+        ],
+        [
+          "raw",
+          515
+        ],
+        [
+          "clusterfuzz-pocs",
+          423
+        ],
+        [
+          "NoobCTF 0x1",
+          345
+        ],
+        [
+          "pages",
+          302
+        ],
+        [
+          "HTB Business CTF 2024: The Vault Of Hope",
+          281
+        ],
+        [
+          "articles",
+          260
+        ],
+        [
+          "HackTheBox",
+          223
+        ],
+        [
+          "explanations",
+          196
+        ],
+        [
+          "references",
+          176
+        ],
+        [
+          "TryHackMe",
+          164
+        ],
+        [
+          "Easy",
+          164
+        ],
+        [
+          "official",
+          151
+        ]
+      ],
+      "top_tags": [
+        "webexploitation",
+        "burpsuite",
+        "sqlite",
+        "urldecoding",
+        "voip, server maintenance, clusterhat, raspberry pi, raspberry pi zero, cluster, cluster hat",
+        "sporter.md, competiții sportive moldova, alergare moldova, ciclism moldova, triatlon moldova, înregistrare online sport, bilete sport chișinău",
+        "university of new haven",
+        "yahoo, yahoo home page, yahoo homepage, yahoo search, yahoo mail, yahoo messenger, yahoo games, news, finance, sport, entertainment",
+        "ctf writeups,hack the box walkthrough,tryhackme writeup,hackthebox,thm",
+        "starpwn ctf 2026 writeup part 2,tumbling through space ctf writeup,time to intercept hohmann transfer ctf,vanguard orbital security gitea ctf,space infiltrations nasa cfs ctf,one to rule them all mavlink eeprom ctf,mission control supply chain ctf,hohmann transfer phasing orbit ctf,spacecraft detumbling angular momentum ctf,gitea actions secret exfiltration ctf,nasa cfs golden image supply chain attack,mavlink 2 signing key eeprom extraction,unpinned dependency pypi ctf exploit,ardupilot eeprom key ctf,ground operations space ctf 2026",
+        "starpwn ctf",
+        "starpwn ctf 2026",
+        "ctf writeup",
+        "space ctf",
+        "orbital mechanics",
+        "hohmann transfer",
+        "gpn ctf recipe for disaster writeup,gets buffer overflow ctf,char note overflow int price,adjacent struct field overflow,c11 deprecated gets ctf,morris worm gets vulnerability",
+        "gpn ctf 2026",
+        "recipe for disaster",
+        "gets overflow",
+        "stack buffer overflow",
+        "adjacent field overwrite",
+        "c11 deprecated gets",
+        "logic",
+        "api"
+      ],
+      "tools": [],
+      "years": {
+        "1996": 2,
+        "1999": 3,
+        "2000": 15,
+        "2003": 2,
+        "2008": 4,
+        "2009": 6,
+        "2010": 5,
+        "2011": 59,
+        "2012": 59,
+        "2013": 119,
+        "2014": 788,
+        "2015": 784,
+        "2016": 1934,
+        "2017": 2004,
+        "2018": 3147,
+        "2019": 2121,
+        "2020": 3071,
+        "2021": 1964,
+        "2022": 1756,
+        "2023": 2458,
+        "2024": 1828,
+        "2025": 1817,
+        "2026": 752
+      },
+      "examples": [
+        {
+          "task": "bpf_badjmp",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/bpf_badjmp.md",
+          "chars": 29157
+        },
+        {
+          "task": "Maelstrom",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/Maelstrom.md",
+          "chars": 28316
+        },
+        {
+          "task": "Run Run Run!",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/Run Run Run!.md",
+          "chars": 27438
+        },
+        {
+          "task": "11011001",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/11011001.md",
+          "chars": 27435
+        },
+        {
+          "task": "Tenet",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/Tenet.md",
+          "chars": 27432
+        },
+        {
+          "task": "taxes",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/taxes.md",
+          "chars": 27286
+        },
+        {
+          "task": "Courier",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/Courier.md",
+          "chars": 26530
+        },
+        {
+          "task": "mathsh",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/mathsh.md",
+          "chars": 26023
+        }
+      ]
+    },
+    "stego": {
+      "count": 545,
+      "top_events": [
+        [
+          "tools",
+          17
+        ],
+        [
+          "ringzer0ctf",
+          14
+        ],
+        [
+          "ShaktiCTF20",
+          12
+        ],
+        [
+          "RingZer0-CTF-Writeup",
+          11
+        ],
+        [
+          "raw",
+          9
+        ],
+        [
+          "Rooms",
+          9
+        ],
+        [
+          "2020-Qualifiers",
+          8
+        ],
+        [
+          "CTF-challs",
+          8
+        ],
+        [
+          "School CTF 2015",
+          7
+        ],
+        [
+          "UMDCTF 2021",
+          7
+        ],
+        [
+          "HICyberCon",
+          6
+        ],
+        [
+          "DEADFACE CTF 2024",
+          6
+        ],
+        [
+          "articles",
+          6
+        ],
+        [
+          "IDEH v3 CTF",
+          6
+        ],
+        [
+          "ctfatcit25",
+          6
+        ]
+      ],
+      "top_tags": [
+        "stego",
+        "starpwn ctf 2026 writeup,starpwn ctf 2026 part 1,strange holos ctf writeup,silent beacon ccsds ctf,oversized downlink lsb steganography ctf,beaconing from above morse ctf,connect the dots mavlink ctf,deadly parade gps jammer ctf,ccsds covert channel ctf,vigenere hal 9000 ctf,rot13 graffiti ctf,c2pa png chunk distraction ctf,gps jammer trilateration ctf writeup,mavlink v2 drone track visualization ctf,space communications ctf 2026",
+        "starpwn ctf",
+        "starpwn ctf 2026",
+        "ctf writeup",
+        "space ctf",
+        "misc",
+        "image steganography"
+      ],
+      "tools": [
+        [
+          "steghide",
+          119
+        ],
+        [
+          "zsteg",
+          82
+        ],
+        [
+          "exiftool",
+          73
+        ],
+        [
+          "binwalk",
+          66
+        ],
+        [
+          "stegsolve",
+          53
+        ],
+        [
+          "outguess",
+          30
+        ],
+        [
+          "aperisolve",
+          11
+        ]
+      ],
+      "years": {
+        "2013": 1,
+        "2014": 12,
+        "2015": 50,
+        "2016": 48,
+        "2017": 17,
+        "2018": 19,
+        "2019": 18,
+        "2020": 45,
+        "2021": 21,
+        "2022": 21,
+        "2023": 32,
+        "2024": 29,
+        "2025": 23,
+        "2026": 31
+      },
+      "examples": [
+        {
+          "task": "PW API",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/PW API.md",
+          "chars": 18478
+        },
+        {
+          "task": "System_Hacking",
+          "event": "modules",
+          "year": null,
+          "url": "https://github.com/Aftab700/CEH_Notes/blob/fb02a822550e72a31cfa8c14d482a96c5d30ea50/modules/System_Hacking.md",
+          "chars": 17499
+        },
+        {
+          "task": "images",
+          "event": "techniques",
+          "year": null,
+          "url": "https://github.com/Zeecka/AperiSolve/blob/4e9f3944a4706c36ee5ffd8d04b0713fb5694a5c/aperisolve/wiki_content/en/techniques/images.md",
+          "chars": 14372
+        },
+        {
+          "task": "cheatsheet",
+          "event": "en",
+          "year": null,
+          "url": "https://github.com/Zeecka/AperiSolve/blob/4e9f3944a4706c36ee5ffd8d04b0713fb5694a5c/aperisolve/cheatsheet_content/en/cheatsheet.md",
+          "chars": 13188
+        },
+        {
+          "task": "steganography",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/welchbj/ctf/blob/8050dac9256c3160dc258fd1a3fc98fd733a3b60/docs/steganography.md",
+          "chars": 9972
+        },
+        {
+          "task": "sidhe",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/sidhe.md",
+          "chars": 8814
+        },
+        {
+          "task": "audio",
+          "event": "techniques",
+          "year": null,
+          "url": "https://github.com/Zeecka/AperiSolve/blob/4e9f3944a4706c36ee5ffd8d04b0713fb5694a5c/aperisolve/wiki_content/en/techniques/audio.md",
+          "chars": 8231
+        },
+        {
+          "task": "README",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/ragibson/Steganography/blob/b4ca2a582cc9bfa0f91e97f1f11af2cb8494a55b/README.md",
+          "chars": 8159
+        }
+      ]
+    },
+    "blockchain": {
+      "count": 953,
+      "top_events": [
+        [
+          "Paradigm CTF 2023",
+          72
+        ],
+        [
+          "Web3-CTF-Intensive-CoLearning",
+          44
+        ],
+        [
+          "Cyber Apocalypse CTF 2025: Tales from Eldoria",
+          34
+        ],
+        [
+          "pages",
+          32
+        ],
+        [
+          "Ethernaut CTF 2024",
+          28
+        ],
+        [
+          "ctf-challenges",
+          27
+        ],
+        [
+          "zh",
+          22
+        ],
+        [
+          "zh-tw",
+          22
+        ],
+        [
+          "finals",
+          20
+        ],
+        [
+          "Ha2ryzhang",
+          17
+        ],
+        [
+          "Ching367436",
+          17
+        ],
+        [
+          "articles",
+          17
+        ],
+        [
+          "CTF-notes",
+          16
+        ],
+        [
+          "contracts",
+          13
+        ],
+        [
+          "PeiQi-Wiki",
+          12
+        ]
+      ],
+      "top_tags": [
+        "sekai ctf 2026 writeup,sekai ctf writeup,open world ton ctf writeup,pp farming reentrancy writeup,pp farming 2 writeup transparent proxy,oneline6ryp7o writeup,migurimental writeup nextjs nxtpid,ppp afc_list writeup,untitled encore writeup ebpf,6-7 puzzle hunt writeup,bejeweled writeup sekai,sekaiid writeup adb run-as,impossible stego writeup ai gateway,ctf step by step writeup 2026",
+        "sekai ctf",
+        "sekai ctf 2026",
+        "ctf writeup",
+        "ton blockchain ctf",
+        "solidity reentrancy",
+        "transparent proxy storage collision",
+        "anti-slop ctf 2026 blockchain writeup,finality cache writeup,canopy cache writeup,bridge receipt vm commitment patch ctf,packbits expand overflow bind table,validator vs consumer split ctf,session lcg xor stream recovery,guardian gdb digest recompute,varint mutation 20000 to 80000,ctf blockchain step by step",
+        "anti-slop ctf",
+        "anti-slopctf 2026",
+        "blockchain ctf",
+        "bridge protocol",
+        "vm commitment",
+        "packbits decompression overflow"
+      ],
+      "tools": [
+        [
+          "foundry",
+          120
+        ],
+        [
+          "cast",
+          99
+        ],
+        [
+          "etherscan",
+          81
+        ],
+        [
+          "hardhat",
+          65
+        ],
+        [
+          "remix",
+          44
+        ],
+        [
+          "slither",
+          13
+        ],
+        [
+          "web3py",
+          9
+        ]
+      ],
+      "years": {
+        "2014": 2,
+        "2015": 2,
+        "2016": 3,
+        "2017": 12,
+        "2018": 28,
+        "2019": 19,
+        "2020": 14,
+        "2021": 23,
+        "2022": 60,
+        "2023": 144,
+        "2024": 105,
+        "2025": 94,
+        "2026": 22
+      },
+      "examples": [
+        {
+          "task": "access-control",
+          "event": "pages",
+          "year": 2023,
+          "url": "https://github.com/sajjadium/ctf-archives/blob/e1531e41772d80b034bd2dc171b47773008e9c51/ctfs/BlazCTF/2023/Eazy_NFT/project/lib/openzeppelin-contracts/docs/modules/ROOT/pages/access-control.adoc",
+          "chars": 24449
+        },
+        {
+          "task": "Web3笔记",
+          "event": "NoobCTF 0x1",
+          "year": 2020,
+          "url": "https://github.com/Lo4pca/NoobCTF/blob/2d121bb3af32c667ea8253ee17fa88c80ae5e4c0/笔记/Web3/Web3笔记.md",
+          "chars": 21952
+        },
+        {
+          "task": "Blockchain",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/tyd2000/CTFwriteUp/blob/2c72522d058557bcd114e97c9dbc9652ec0d4cdb/Blockchain.md",
+          "chars": 21801
+        },
+        {
+          "task": "README",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/juancito-dev/the-ethernaut-solutions/blob/468b47d320cc7c83580a65731d4014ab266a15de/README.md",
+          "chars": 21418
+        },
+        {
+          "task": "2017-03",
+          "event": "audits",
+          "year": 2023,
+          "url": "https://github.com/sajjadium/ctf-archives/blob/e1531e41772d80b034bd2dc171b47773008e9c51/ctfs/BlazCTF/2023/Eazy_NFT/project/lib/openzeppelin-contracts/audits/2017-03.md",
+          "chars": 19588
+        },
+        {
+          "task": "governance",
+          "event": "pages",
+          "year": 2023,
+          "url": "https://github.com/sajjadium/ctf-archives/blob/e1531e41772d80b034bd2dc171b47773008e9c51/ctfs/BlazCTF/2023/Eazy_NFT/project/lib/openzeppelin-contracts/docs/modules/ROOT/pages/governance.adoc",
+          "chars": 18076
+        },
+        {
+          "task": "[CTF]_Blockchain",
+          "event": "CTF-detailed-writeups",
+          "year": null,
+          "url": "https://github.com/kokifish/CTF-detailed-writeups/blob/beddb05fe80b82f17fdd799b162281e74279625a/[CTF]_Blockchain.md",
+          "chars": 15534
+        },
+        {
+          "task": "smart-contract-web3-attacks",
+          "event": "techniques",
+          "year": null,
+          "url": "https://github.com/Encod3d-Sec/TORCH/blob/d21b6c94982cec09c88ae9c0e98f4e3865de7148/wiki/techniques/blockchain/smart-contract-web3-attacks.md",
+          "chars": 13501
+        }
+      ]
+    },
+    "crypto": {
+      "count": 9090,
+      "top_events": [
+        [
+          "UNbreakable International 2024 - Team Phase",
+          942
+        ],
+        [
+          "articles",
+          229
+        ],
+        [
+          "raw",
+          175
+        ],
+        [
+          "NoobCTF 0x1",
+          104
+        ],
+        [
+          "Quals",
+          87
+        ],
+        [
+          "picoCTF 2018",
+          76
+        ],
+        [
+          "quals",
+          72
+        ],
+        [
+          "TryHackMe",
+          64
+        ],
+        [
+          "HTB Business CTF 2024: The Vault Of Hope",
+          60
+        ],
+        [
+          "asymmetric",
+          59
+        ],
+        [
+          "HackTheBox",
+          59
+        ],
+        [
+          "finals",
+          55
+        ],
+        [
+          "CSAW-Quals",
+          53
+        ],
+        [
+          "zh",
+          48
+        ],
+        [
+          "zh-tw",
+          48
+        ]
+      ],
+      "top_tags": [
+        "crypto",
+        "cryptography",
+        "ctf writeup",
+        "ctf 2026",
+        "rsa",
+        "forensics",
+        "reverse engineering",
+        "sctf",
+        "base64",
+        "sctf2026",
+        "seccon ctf 14 quals",
+        "btsctf",
+        "gcd",
+        "caesar-cipher",
+        "web exploitation",
+        "club league",
+        "sunshinectf 2025",
+        "bkisc ctf 2026 cryptografie writeup,java filesystempreferences dirname,java altbase64 decoder,altbase64 alphabet,utf-16 base64 ctf",
+        "bkisc",
+        "bkisc-ctf",
+        "java",
+        "encoding",
+        "fcp",
+        "btsctf 2026 fcp writeup,fcp writeup breakthesyntax,tls_rsa_with_aes_128_cbc_sha decrypt,go big.int rsa memory dump,extended master secret prf,tls session resumption decrypt pcap",
+        "breakthesyntax"
+      ],
+      "tools": [
+        [
+          "gmpy2",
+          564
+        ],
+        [
+          "openssl",
+          367
+        ],
+        [
+          "sagemath",
+          257
+        ],
+        [
+          "sympy",
+          230
+        ],
+        [
+          "z3",
+          163
+        ],
+        [
+          "pycryptodome",
+          105
+        ],
+        [
+          "RsaCtfTool",
+          93
+        ],
+        [
+          "fpylll",
+          34
+        ],
+        [
+          "pari",
+          26
+        ],
+        [
+          "cado-nfs",
+          10
+        ]
+      ],
+      "years": {
+        "2000": 3,
+        "2011": 2,
+        "2013": 20,
+        "2014": 79,
+        "2015": 328,
+        "2016": 482,
+        "2017": 236,
+        "2018": 434,
+        "2019": 337,
+        "2020": 528,
+        "2021": 503,
+        "2022": 503,
+        "2023": 563,
+        "2024": 1673,
+        "2025": 598,
+        "2026": 283
+      },
+      "examples": [
+        {
+          "task": "modern-ciphers-2",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-crypto/modern-ciphers-2.md",
+          "chars": 29861
+        },
+        {
+          "task": "architecture",
+          "event": "rules",
+          "year": null,
+          "url": "https://github.com/goshs-labs/goshs/blob/34e3083cabaef8733fcf4e8ca2a256331125eb9a/.claude/rules/architecture.md",
+          "chars": 29616
+        },
+        {
+          "task": "RSA",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/RSA.md",
+          "chars": 29401
+        },
+        {
+          "task": "classic-ciphers",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-crypto/classic-ciphers.md",
+          "chars": 29111
+        },
+        {
+          "task": "modern-ciphers-3",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-crypto/modern-ciphers-3.md",
+          "chars": 27872
+        },
+        {
+          "task": "11-imap-pop3",
+          "event": "04-footprinting",
+          "year": null,
+          "url": "https://github.com/jameskaois/ctf-writeups/blob/66088bfcfb72e8fb6de2463365141f645f8963e0/cpts/04-footprinting/11-imap-pop3.md",
+          "chars": 27400
+        },
+        {
+          "task": "Backup - frank",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/Backup - frank.md",
+          "chars": 26707
+        },
+        {
+          "task": "solution",
+          "event": "ctf-2017-release",
+          "year": 2017,
+          "url": "https://github.com/BSidesSF/ctf-2017-release/blob/6ee9f99764e096dc2d30499c531925897facc561/crypto/[]root/solution/README.md",
+          "chars": 25692
+        }
+      ]
+    },
+    "web": {
+      "count": 10834,
+      "top_events": [
+        [
+          "welcome-ctf-2021",
+          368
+        ],
+        [
+          "wiki",
+          196
+        ],
+        [
+          "Vuln",
+          180
+        ],
+        [
+          "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          173
+        ],
+        [
+          "HackTheBox",
+          161
+        ],
+        [
+          "articles",
+          148
+        ],
+        [
+          "quals",
+          131
+        ],
+        [
+          "buuctf",
+          131
+        ],
+        [
+          "NoobCTF 0x1",
+          104
+        ],
+        [
+          "techniques",
+          103
+        ],
+        [
+          "Quals: Saudi and Oman National Cyber Security CTF",
+          88
+        ],
+        [
+          "HTB Business CTF 2024: The Vault Of Hope",
+          80
+        ],
+        [
+          "Quals",
+          74
+        ],
+        [
+          "Portswigger-Labs",
+          70
+        ],
+        [
+          "picoCTF 2018",
+          66
+        ]
+      ],
+      "top_tags": [
+        "web",
+        "ctf writeup",
+        "web exploitation",
+        "web security",
+        "php",
+        "xss",
+        "tryhackme",
+        "crypto",
+        "bot",
+        "stored",
+        "btsctf 2026 pokecollector writeup,pokecollector writeup,idor jwt writeup,client supplied id idor,broken access control api",
+        "btsctf",
+        "breakthesyntax",
+        "idor",
+        "broken access control",
+        "jwt",
+        "how to get into cybersecurity,how to get into cybersecurity with ctfs,learn cybersecurity with ctf,cybersecurity for beginners,cybersecurity roadmap 2026,how to learn ethical hacking,ctf for beginners,best ctf platforms for beginners,how to start capture the flag,tryhackme vs hack the box for beginners,learn penetration testing from scratch,cybersecurity home lab beginner,how to become a hacker legally,self taught cybersecurity roadmap,cybersecurity skills to learn first",
+        "how to get into cybersecurity",
+        "learn cybersecurity",
+        "cybersecurity for beginners",
+        "ctf for beginners",
+        "capture the flag",
+        "tryhackme pickle rick,pickle rick walkthrough,command injection ctf",
+        "command injection",
+        "privilege escalation"
+      ],
+      "tools": [
+        [
+          "curl",
+          1711
+        ],
+        [
+          "burp",
+          1223
+        ],
+        [
+          "sqlmap",
+          394
+        ],
+        [
+          "ffuf",
+          305
+        ],
+        [
+          "gobuster",
+          282
+        ],
+        [
+          "nuclei",
+          115
+        ],
+        [
+          "nikto",
+          77
+        ],
+        [
+          "jwt_tool",
+          69
+        ],
+        [
+          "wfuzz",
+          66
+        ],
+        [
+          "postman",
+          41
+        ]
+      ],
+      "years": {
+        "1999": 1,
+        "2000": 3,
+        "2010": 1,
+        "2012": 1,
+        "2013": 25,
+        "2014": 65,
+        "2015": 278,
+        "2016": 379,
+        "2017": 151,
+        "2018": 386,
+        "2019": 336,
+        "2020": 494,
+        "2021": 818,
+        "2022": 517,
+        "2023": 712,
+        "2024": 706,
+        "2025": 675,
+        "2026": 234
+      },
+      "examples": [
+        {
+          "task": "metasploitable2",
+          "event": "vulnlabs",
+          "year": null,
+          "url": "https://github.com/jusot99/jusotlabs/blob/66fbfbf92d2d1cc7e6f8c361e96955e872074987/writeups/vulnlabs/metasploitable2.md",
+          "chars": 28278
+        },
+        {
+          "task": "darkzeroreturns",
+          "event": "hard",
+          "year": null,
+          "url": "https://github.com/jameskaois/ctf-writeups/blob/66088bfcfb72e8fb6de2463365141f645f8963e0/hackthebox/machines/windows/hard/darkzeroreturns.md",
+          "chars": 28175
+        },
+        {
+          "task": "TI-1337 Plus CE",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/TI-1337 Plus CE.md",
+          "chars": 27793
+        },
+        {
+          "task": "OWASP Top 10 Desktop AppSec (2021)",
+          "event": "Thick Client Security",
+          "year": null,
+          "url": "https://github.com/GTekSD/SUASS/blob/705a20c87a9c5a0acf866cb48a3667ec5ef01c15/Thick Client Security/OWASP Top 10 Desktop AppSec (2021).md",
+          "chars": 27701
+        },
+        {
+          "task": "hard",
+          "event": "HTB Business CTF 2024: The Vault Of Hope",
+          "year": 2024,
+          "url": "https://github.com/momenbasel/htb-writeups/blob/a3a1efa73e3a935bc423941ac622fde48475b6c6/machines/hard/README.md",
+          "chars": 27212
+        },
+        {
+          "task": "who knows john dows_",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/who knows john dows_.md",
+          "chars": 26329
+        },
+        {
+          "task": "client-side",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-web/client-side.md",
+          "chars": 24142
+        },
+        {
+          "task": "attack-paths",
+          "event": "HTB Business CTF 2024: The Vault Of Hope",
+          "year": 2024,
+          "url": "https://github.com/momenbasel/htb-writeups/blob/a3a1efa73e3a935bc423941ac622fde48475b6c6/attack-paths.md",
+          "chars": 23820
+        }
+      ]
+    },
+    "misc": {
+      "count": 3841,
+      "top_events": [
+        [
+          "buuctf",
+          142
+        ],
+        [
+          "quals",
+          72
+        ],
+        [
+          "NoobCTF 0x1",
+          67
+        ],
+        [
+          "finals",
+          53
+        ],
+        [
+          "HITB-XCTF GSEC CTF 2018 Quals",
+          50
+        ],
+        [
+          "Quals",
+          45
+        ],
+        [
+          "commands",
+          39
+        ],
+        [
+          "UMDCTF 2023",
+          29
+        ],
+        [
+          "zh",
+          28
+        ],
+        [
+          "zh-tw",
+          28
+        ],
+        [
+          "ctf-wiki-en",
+          25
+        ],
+        [
+          "lactf-archive",
+          25
+        ],
+        [
+          "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          24
+        ],
+        [
+          "moectf",
+          24
+        ],
+        [
+          "HTB Business CTF 2024: The Vault Of Hope",
+          22
+        ]
+      ],
+      "top_tags": [
+        "misc",
+        "ctf writeup",
+        "miscellaneous",
+        "tpm2",
+        "misc challenge",
+        "l3akctf",
+        "forensics",
+        "broncoctf",
+        "z0d1akctf 2026 qualifiers writeup,z0d1akctf 2026 misc writeup,z0d1akctf 2026 miscellaneous writeup,z0d1akctf genie writeup,z0d1akctf ihatedaa writeup,z0d1akctf control plane writeup,z0d1akctf sanity check writeup,game boy authenticated gold counter bypass ctf,gb rom cheat port replay attack ctf,parallel bfs http graph traversal ctf,cyclic graph dfs recursion trap,evm kernel parser differential little endian big endian,delegatecall rotate slot storage arm gate ctf,vault settle ticket drain ctf,cloudflare snippet sanity check fragment,base58 concatenation flag ctf,hostname keyed cloudflare injection,z0d1akctf 2026 solutions,ctf step by step 2026",
+        "z0d1akctf",
+        "z0d1akctf 2026",
+        "z0d1ak ctf",
+        "z0d1akctf qualifiers",
+        "bushbashctf 2026 misc writeup,bushbashctf 2026 osint writeup,signal haze ctf sstv martin m1,spiritual interception ctf hellschreiber,the cssa hackerman i ctf geolocation,sstv ctf challenge 2026,martin m1 sstv decode ctf,hellschreiber dot matrix ctf,seven tone concurrent bitmap ctf,visual geolocation ctf anu csit,audio steganography sstv ctf 2026,ogg vorbis sstv ctf,goertzel tone detection ctf,instantaneous frequency sstv ctf,ctf geolocation jpeg no gps exif",
+        "bushbashctf",
+        "bushbashctf 2026",
+        "osint",
+        "sstv",
+        "asis ctf quals 2026 writeup,asis ctf 2026 misc writeup,asis ctf mic check writeup,asis ctf mic check solution,seven segment ascii decoder ctf,leetspeak seven segment ctf,proportional seven segment font ctf,ascii art leet ctf solve,asis ctf 2026 solutions,ctf misc step by step 2026",
+        "asis ctf",
+        "asis ctf quals 2026",
+        "asis ctf 2026",
+        "uiuctf 2026 writeup,uiuctf 2026 misc writeup,uiuctf 2026 miscellaneous writeup,uiuctf jail writeup,uiuctf smaller-jail writeup,uiuctf emacsjail2 writeup,uiuctf java securitymanager bypass,java getdeclaredfields0 system security bypass,pytorch cnn source classifier bypass ctf,adversarial java source suffix ctf,java identifier ignorable code point bypass,java unicode escape javac translation ctf,emacs 30.2 native compile jail bypass,featurep compiler macro eval ctf,capstone control flow group validator bypass,byte-compile-initial-macro-environment bypass,uiuctf 2026 solutions,ctf step by step 2026",
+        "uiuctf",
+        "uiuctf 2026"
+      ],
+      "tools": [],
+      "years": {
+        "2013": 11,
+        "2014": 34,
+        "2015": 169,
+        "2016": 223,
+        "2017": 121,
+        "2018": 163,
+        "2019": 127,
+        "2020": 284,
+        "2021": 164,
+        "2022": 210,
+        "2023": 376,
+        "2024": 454,
+        "2025": 352,
+        "2026": 232
+      },
+      "examples": [
+        {
+          "task": "SKILL",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-misc/SKILL.md",
+          "chars": 28384
+        },
+        {
+          "task": "Happy Fun Binary Pt.1",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/Happy Fun Binary Pt.1.md",
+          "chars": 24425
+        },
+        {
+          "task": "encodings-advanced",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-misc/encodings-advanced.md",
+          "chars": 23554
+        },
+        {
+          "task": "games-and-vms",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-misc/games-and-vms.md",
+          "chars": 21163
+        },
+        {
+          "task": "encodings",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-misc/encodings.md",
+          "chars": 19177
+        },
+        {
+          "task": "Break In 2017-Mysterious GIF",
+          "event": "CTF-detailed-writeups",
+          "year": 2017,
+          "url": "https://github.com/kokifish/CTF-detailed-writeups/blob/beddb05fe80b82f17fdd799b162281e74279625a/misc/image_analysis_breakin_ctf_2017_Mysterious_GIF/Break In 2017-Mysterious GIF.md",
+          "chars": 17034
+        },
+        {
+          "task": "bashjails",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-misc/bashjails.md",
+          "chars": 16012
+        },
+        {
+          "task": "[CTF]_Misc",
+          "event": "CTF-detailed-writeups",
+          "year": null,
+          "url": "https://github.com/kokifish/CTF-detailed-writeups/blob/beddb05fe80b82f17fdd799b162281e74279625a/[CTF]_Misc.md",
+          "chars": 15676
+        }
+      ]
+    },
+    "pwn": {
+      "count": 8821,
+      "top_events": [
+        [
+          "articles",
+          243
+        ],
+        [
+          "raw",
+          174
+        ],
+        [
+          "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          167
+        ],
+        [
+          "quals",
+          135
+        ],
+        [
+          "NoobCTF 0x1",
+          131
+        ],
+        [
+          "Quals",
+          100
+        ],
+        [
+          "doc",
+          72
+        ],
+        [
+          "picoCTF 2018",
+          66
+        ],
+        [
+          "finals",
+          62
+        ],
+        [
+          "commands",
+          55
+        ],
+        [
+          "writeup",
+          55
+        ],
+        [
+          "CSAW-Quals",
+          52
+        ],
+        [
+          "CSAW-Finals",
+          44
+        ],
+        [
+          "XNUCA2019Qualifier",
+          44
+        ],
+        [
+          "Categories",
+          43
+        ]
+      ],
+      "top_tags": [
+        "pwn",
+        "binary exploitation",
+        "shell-storm, shellcode, jonathan salwan, program analysis, binary analysis, reverse engineering, deobfuscation, fuzzing",
+        "ctf writeup",
+        "binary",
+        "ret2win",
+        "sas ctf 2026 quals",
+        "d-ctf",
+        "buffer-overflow",
+        "rop",
+        "pwnable",
+        "uiuctf 2026 pwn writeup,uiuctf 2026 binary exploitation writeup,uiuctf firefly complete combustion writeup,uiuctf sparxie vanishing encore writeup,lua 5.5 bytecode sandbox escape ctf,op_forloop type confusion payload arithmetic lua,luai_verifycode empty stock lua exploit,chgivalue tag preservation type confusion,fake tstring arbitrary read lua ctf,fake table arbitrary write lua ctf,fclose got overwrite fflush stdio buffer retention,hidden loadfile luab_loadfile pointer arithmetic,webassembly emscripten sandbox escape ctf,blake2s route coverage gap spx2 pass ctf,duplicate clip relocation use after free,queue slot pointer rewrite lens draft pool ctf,sparxie encore proof blake2s witness forgery,uiuctf 2026 solutions,ctf step by step 2026",
+        "uiuctf",
+        "uiuctf 2026",
+        "uiuc ctf",
+        "bushbashctf 2026 writeup,hack the vault ii ctf writeup,adjacent buffer overread ctf,printf %s overread ctf,nul overwrite stack buffer ctf,getchar input terminator exploit,password leak printf ctf,buffer password alias stack ctf,two connection exploit ctf,binary exploitation ctf 2026,stack buffer layout exploit,c string overread ctf challenge,bushbash ctf binary exploit,fread nul overwrite ctf,socket shutdown exploit ctf",
+        "bushbashctf",
+        "bushbashctf 2026",
+        "buffer overread",
+        "z0d1akctf 2026 qualifiers pwn writeup,z0d1akctf 2026 binary exploitation writeup,z0d1akctf salvage protocol writeup,z0d1akctf rapture writeup,z0d1akctf house xiii writeup,z0d1akctf dead reckoning writeup,z0d1akctf phantom phase writeup,z0d1akctf paperweight writeup,z0d1akctf expert witness writeup,z0d1akctf pelagic palimpsest writeup,z0d1akctf undertow writeup,aarch64 top byte ignore validator vs store ctf,vm validator unsigned executor sign extended ctf,tcache safe-linking bypass ubuntu glibc 2.35 ctf,poppler tilingpatternfill 32-bit wrap heap overflow ctf,moepack salted hash collision native worker python auditor ctf,nuitka plugin memfd elf supply chain pwn,checkpoint pointer aliasing gaussian elimination gf2 seal recovery,z0d1akctf 2026 solutions,ctf pwn step by step 2026",
+        "z0d1akctf",
+        "z0d1akctf 2026",
+        "z0d1ak ctf",
+        "z0d1akctf qualifiers",
+        "kaliteamctf"
+      ],
+      "tools": [
+        [
+          "gdb",
+          2396
+        ],
+        [
+          "checksec",
+          1229
+        ],
+        [
+          "pwntools",
+          930
+        ],
+        [
+          "one_gadget",
+          566
+        ],
+        [
+          "pwndbg",
+          374
+        ],
+        [
+          "gef",
+          352
+        ],
+        [
+          "ROPgadget",
+          254
+        ],
+        [
+          "ropper",
+          113
+        ],
+        [
+          "libc-database",
+          98
+        ],
+        [
+          "seccomp-tools",
+          70
+        ],
+        [
+          "patchelf",
+          58
+        ],
+        [
+          "angr",
+          48
+        ]
+      ],
+      "years": {
+        "1996": 1,
+        "2007": 4,
+        "2010": 1,
+        "2011": 6,
+        "2012": 2,
+        "2013": 35,
+        "2014": 75,
+        "2015": 317,
+        "2016": 377,
+        "2017": 285,
+        "2018": 520,
+        "2019": 638,
+        "2020": 797,
+        "2021": 698,
+        "2022": 592,
+        "2023": 637,
+        "2024": 543,
+        "2025": 725,
+        "2026": 265
+      },
+      "examples": [
+        {
+          "task": "heap-2022",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/heap-2022.md",
+          "chars": 29550
+        },
+        {
+          "task": "blind-piloting",
+          "event": "b01lersctf2020",
+          "year": 2020,
+          "url": "https://github.com/datajerk/ctf-write-ups/blob/9761bf7b2ef33adac60c62cdbd76124407a8041b/b01lersctf2020/blind-piloting/README.md",
+          "chars": 28909
+        },
+        {
+          "task": "Catastrophe",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/Catastrophe.md",
+          "chars": 28865
+        },
+        {
+          "task": "dead-canary",
+          "event": "redpwnctf2020",
+          "year": 2020,
+          "url": "https://github.com/datajerk/ctf-write-ups/blob/9761bf7b2ef33adac60c62cdbd76124407a8041b/redpwnctf2020/dead-canary/README.md",
+          "chars": 27405
+        },
+        {
+          "task": "babypwn",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/babypwn.md",
+          "chars": 25481
+        },
+        {
+          "task": "Memory",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/Memory.md",
+          "chars": 25191
+        },
+        {
+          "task": "sir-marksalot",
+          "event": "damctf2021",
+          "year": 2021,
+          "url": "https://github.com/datajerk/ctf-write-ups/blob/9761bf7b2ef33adac60c62cdbd76124407a8041b/damctf2021/sir-marksalot/README.md",
+          "chars": 24118
+        },
+        {
+          "task": "ZigZag",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/ZigZag.md",
+          "chars": 23417
+        }
+      ]
+    },
+    "rev": {
+      "count": 5462,
+      "top_events": [
+        [
+          "CSAW-Quals",
+          231
+        ],
+        [
+          "quals",
+          88
+        ],
+        [
+          "Quals",
+          86
+        ],
+        [
+          "NoobCTF 0x1",
+          83
+        ],
+        [
+          "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          82
+        ],
+        [
+          "raw",
+          65
+        ],
+        [
+          "CSAW-Finals",
+          62
+        ],
+        [
+          "articles",
+          54
+        ],
+        [
+          "picoCTF 2019",
+          52
+        ],
+        [
+          "picoCTF 2021",
+          46
+        ],
+        [
+          "picoCTF 2018",
+          45
+        ],
+        [
+          "AndroidReverse101_Indonesian",
+          44
+        ],
+        [
+          "zh",
+          40
+        ],
+        [
+          "zh-tw",
+          40
+        ],
+        [
+          "InCTFi",
+          34
+        ]
+      ],
+      "top_tags": [
+        "rev",
+        "reverse engineering",
+        "ctf writeup",
+        "reverse",
+        "seccon ctf 14 quals",
+        "club league",
+        "re",
+        "strings",
+        "reverseengineering",
+        "d3ctf",
+        "h7ctf 2025",
+        "fiesta 2025",
+        "crack, keygen, serial number, activate, activation, regfile",
+        "scriptctf 2026 writeup,scriptctf 2026 crypto writeup,scriptctf 2026 reverse writeup,scriptctf misdirection writeup,scriptctf funk writeup,bacon cipher 24 letter alphabet ctf,bacons original alphabet i j u v shared,5-bit binary bacon cipher writeup,115 bit blob divisible by 5,brainfuck timing side channel ctf,brainfuck algebraic reverse engineering,brainfuck clear loop iteration count flag,brainfuck ast folding solver,brainfuck comparison template ctf,brainfuck +[] infinite loop sentinel,scriptctf 2026 solutions,ctf step by step 2026",
+        "scriptctf",
+        "scriptctf 2026",
+        "script ctf",
+        "cryptography",
+        "crypto",
+        "hackthebox vs tryhackme,htb academy review,tryhackme review",
+        "hackthebox",
+        "tryhackme",
+        "training platforms",
+        "learning",
+        "vuwctf 2026 reverse writeup,ilikewords vuwctf writeup,dotsbedashing vuwctf writeup,kaprekar constant 6174 xor key ctf,kaprekar routine reverse engineering,obfuscated url xor decode ctf,nyt wordle url reverse ctf,morse code table reverse engineering ctf,rol8 rotate encoded character ctf,ror32 rolling xor key stream ctf,stripped elf static analysis ctf,anti-debug time check ctf,network gate not source ctf flag,vuwctf reverse challenge,packed morse entry decode ctf"
+      ],
+      "tools": [
+        [
+          "ghidra",
+          852
+        ],
+        [
+          "IDA",
+          739
+        ],
+        [
+          "z3",
+          332
+        ],
+        [
+          "radare2",
+          240
+        ],
+        [
+          "angr",
+          236
+        ],
+        [
+          "frida",
+          206
+        ],
+        [
+          "x64dbg",
+          167
+        ],
+        [
+          "upx",
+          131
+        ],
+        [
+          "dnSpy",
+          69
+        ],
+        [
+          "binaryninja",
+          49
+        ],
+        [
+          "rizin",
+          42
+        ],
+        [
+          "cutter",
+          33
+        ]
+      ],
+      "years": {
+        "2013": 16,
+        "2014": 70,
+        "2015": 235,
+        "2016": 292,
+        "2017": 186,
+        "2018": 267,
+        "2019": 254,
+        "2020": 357,
+        "2021": 361,
+        "2022": 463,
+        "2023": 386,
+        "2024": 464,
+        "2025": 500,
+        "2026": 254
+      },
+      "examples": [
+        {
+          "task": "solution",
+          "event": "quals",
+          "year": 2024,
+          "url": "https://github.com/google/google-ctf/blob/4cd830ab15982958344dfb9befa8719cab31f516/2024/quals/rev-x86perm/solution/writeup.md",
+          "chars": 29102
+        },
+        {
+          "task": "README",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/david942j/seccomp-tools/blob/33b59b3d315ffde8edabacec07ad31393c55e77b/README.md",
+          "chars": 28501
+        },
+        {
+          "task": "07_flake",
+          "event": "Flare-On 10",
+          "year": null,
+          "url": "https://github.com/jk45054/CTF-writeups/blob/38d7cb2278a12b0387723020e576b58d367a76cd/Flare-On 10/07_flake/README.md",
+          "chars": 27565
+        },
+        {
+          "task": "languages-compiled",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-reverse/languages-compiled.md",
+          "chars": 27451
+        },
+        {
+          "task": "pwnykey",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/pwnykey.md",
+          "chars": 26947
+        },
+        {
+          "task": "some-assembly-required",
+          "event": "CyberStakes",
+          "year": 2018,
+          "url": "https://github.com/welchbj/ctf/blob/8050dac9256c3160dc258fd1a3fc98fd733a3b60/writeups/2018/CyberStakes/some-assembly-required/readme.md",
+          "chars": 26846
+        },
+        {
+          "task": "tools-dynamic",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-reverse/tools-dynamic.md",
+          "chars": 25919
+        },
+        {
+          "task": "Weekly_Infosec_Update_05",
+          "event": "Weekly_Infosec_Update(WIU)",
+          "year": null,
+          "url": "https://github.com/RESETHACKER-COMMUNITY/Pentesting-Bugbounty/blob/59cac7d23fabc7882f502fd3b35da5042c6edcf2/ResetCybersecuirty/Weekly_Infosec_Update(WIU)/Weekly_Infosec_Update_05.md",
+          "chars": 25629
+        }
+      ]
+    },
+    "hardware": {
+      "count": 726,
+      "top_events": [
+        [
+          "wiki",
+          126
+        ],
+        [
+          "finals",
+          26
+        ],
+        [
+          "HK Cyber Security New Generation CTF Challenge 2023 (Online)",
+          19
+        ],
+        [
+          "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          19
+        ],
+        [
+          "CTF-challs",
+          19
+        ],
+        [
+          "hc-skill",
+          17
+        ],
+        [
+          "sources",
+          16
+        ],
+        [
+          "knowledge",
+          14
+        ],
+        [
+          "business-ctf-2025",
+          14
+        ],
+        [
+          "quals",
+          13
+        ],
+        [
+          "HTB Business CTF 2024: The Vault Of Hope",
+          11
+        ],
+        [
+          "niteCTF 2024",
+          11
+        ],
+        [
+          "Cyber Apocalypse 2021",
+          10
+        ],
+        [
+          "Hello-CTF",
+          10
+        ],
+        [
+          "Real World CTF 2018 Finals",
+          10
+        ]
+      ],
+      "top_tags": [],
+      "tools": [
+        [
+          "ghidra",
+          21
+        ],
+        [
+          "gnuradio",
+          15
+        ],
+        [
+          "saleae",
+          12
+        ],
+        [
+          "flashrom",
+          12
+        ],
+        [
+          "sigrok",
+          10
+        ],
+        [
+          "openocd",
+          7
+        ]
+      ],
+      "years": {
+        "2011": 1,
+        "2013": 1,
+        "2014": 6,
+        "2015": 9,
+        "2016": 10,
+        "2017": 29,
+        "2018": 16,
+        "2019": 28,
+        "2020": 32,
+        "2021": 37,
+        "2022": 23,
+        "2023": 59,
+        "2024": 78,
+        "2025": 68,
+        "2026": 46
+      },
+      "examples": [
+        {
+          "task": "priority-candidates",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/morluto/awesome-reverse-engineering/blob/df6a2bdf15c565a7d60851e1710090d47b9a9fe4/docs/priority-candidates.md",
+          "chars": 24164
+        },
+        {
+          "task": "iot-hacking",
+          "event": "cybersecurity-domains",
+          "year": null,
+          "url": "https://github.com/The-Art-of-Hacking/h4cker/blob/131f5089c5540ebf8d22f567952ddacd957d2d1b/cybersecurity-domains/hardware-embedded-security/iot-hacking/README.md",
+          "chars": 20580
+        },
+        {
+          "task": "Resonance Lock_ The Harmonic Multiplier",
+          "event": "ApoorvCTF-26-Writeups",
+          "year": null,
+          "url": "https://github.com/CSYClubIIITK/CTF-Writeups/blob/ebaed63c4d9450fa0e1773299e0782414cb88e0b/ApoorvCTF-26-Writeups/Hardware/Resonance Lock_ The Harmonic Multiplier/solution.md",
+          "chars": 16041
+        },
+        {
+          "task": "flagrom",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/flagrom.md",
+          "chars": 15319
+        },
+        {
+          "task": "RFID Penetration Testing",
+          "event": "Wireless Security",
+          "year": null,
+          "url": "https://github.com/GTekSD/SUASS/blob/705a20c87a9c5a0acf866cb48a3667ec5ef01c15/Wireless Security/RFID Penetration Testing.md",
+          "chars": 14392
+        },
+        {
+          "task": "SKILL",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/dslsdzc/rev-skills/blob/1977504515d3f5fa8889da43974feb7a0f4eaab9/.claude/skills/re-iot-proto/SKILL.md",
+          "chars": 12946
+        },
+        {
+          "task": "working-with-the-bbb",
+          "event": "bbb",
+          "year": 2020,
+          "url": "https://github.com/cromulencellc/hackasat-qualifier-2020/blob/28aaf2339517bae9acdef38f03a9dbe4246fab27/spacedb/kubos/docs/obc-docs/bbb/working-with-the-bbb.rst",
+          "chars": 12852
+        },
+        {
+          "task": "kubos-linux-overview",
+          "event": "linux-docs",
+          "year": 2020,
+          "url": "https://github.com/cromulencellc/hackasat-qualifier-2020/blob/28aaf2339517bae9acdef38f03a9dbe4246fab27/spacedb/kubos/docs/ecosystem/linux-docs/kubos-linux-overview.rst",
+          "chars": 12025
+        }
+      ]
+    },
+    "mobile": {
+      "count": 745,
+      "top_events": [
+        [
+          "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          41
+        ],
+        [
+          "articles",
+          33
+        ],
+        [
+          "kb",
+          22
+        ],
+        [
+          "AndroidReverse101",
+          21
+        ],
+        [
+          "labs",
+          16
+        ],
+        [
+          "第一阶段_计算机基础_逆向概论",
+          16
+        ],
+        [
+          "element",
+          10
+        ],
+        [
+          "L3akCTF 2025",
+          8
+        ],
+        [
+          "techniques",
+          8
+        ],
+        [
+          "Quals",
+          7
+        ],
+        [
+          "zh",
+          7
+        ],
+        [
+          "zh-tw",
+          7
+        ],
+        [
+          "tools",
+          7
+        ],
+        [
+          "ctf-wiki-en",
+          6
+        ],
+        [
+          "Categories",
+          6
+        ]
+      ],
+      "top_tags": [
+        "apk",
+        "android",
+        "phone",
+        "mobile",
+        "bkiscctf",
+        "reverse",
+        "bkisc ctf 2026 boring apk writeup,android apk reverse engineering ctf,aes-gcm asset decryption android,ndk basic_string layout,qemu aarch64 standalone .so,meet in the middle ctf solver",
+        "bkisc",
+        "bkisc-ctf",
+        "reverse engineering",
+        "ndk"
+      ],
+      "tools": [
+        [
+          "frida",
+          345
+        ],
+        [
+          "jadx",
+          261
+        ],
+        [
+          "apktool",
+          217
+        ],
+        [
+          "ghidra",
+          112
+        ],
+        [
+          "objection",
+          59
+        ],
+        [
+          "mobsf",
+          25
+        ]
+      ],
+      "years": {
+        "2014": 3,
+        "2015": 18,
+        "2016": 19,
+        "2017": 10,
+        "2018": 17,
+        "2019": 4,
+        "2020": 9,
+        "2021": 13,
+        "2022": 13,
+        "2023": 20,
+        "2024": 22,
+        "2025": 66,
+        "2026": 26
+      },
+      "examples": [
+        {
+          "task": "RULES",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/dhicoc/dsh-reverse-skill/blob/f1b61cf3deec370198ae81a23b8512338002d073/skills/RULES.md",
+          "chars": 26224
+        },
+        {
+          "task": "iOS Application Penetration Testing",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/GTekSD/SUASS/blob/705a20c87a9c5a0acf866cb48a3667ec5ef01c15/Mobile Security/iOS Application Pentesting/iOS Application Penetration Testing.md",
+          "chars": 23098
+        },
+        {
+          "task": "Token-Generator",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/mseclab/AHE17/blob/5dc11893bf17878701f8c7ebbfc84b89bd5218e7/Token-Generator/README.md",
+          "chars": 22050
+        },
+        {
+          "task": "Android - APKSec",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/GTekSD/SUASS/blob/705a20c87a9c5a0acf866cb48a3667ec5ef01c15/Mobile Security/Android Application Pentesting/Android - APKSec.md",
+          "chars": 21470
+        },
+        {
+          "task": "mobile-pentester",
+          "event": "agents",
+          "year": null,
+          "url": "https://github.com/0xSteph/pentest-ai-agents/blob/e5d7aa02c4c0c29a90e4789034b45e0cb7488e89/agents/mobile-pentester.md",
+          "chars": 19276
+        },
+        {
+          "task": "The Ultimate Guide to SSL Pinning Bypass",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/GTekSD/SUASS/blob/705a20c87a9c5a0acf866cb48a3667ec5ef01c15/Mobile Security/Android Application Pentesting/The Ultimate Guide to SSL Pinning Bypass.md",
+          "chars": 18155
+        },
+        {
+          "task": "os-internals",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/ZX41R/awesome-reverse-engineering-and-malware-analysis/blob/37a73c7e739425178be7bd9555b4a2d2d14c95e0/os-internals/README.md",
+          "chars": 17945
+        },
+        {
+          "task": "Jailbreaking iOS",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/GTekSD/SUASS/blob/705a20c87a9c5a0acf866cb48a3667ec5ef01c15/Mobile Security/iOS Application Pentesting/Jailbreaking iOS.md",
+          "chars": 16551
+        }
+      ]
+    },
+    "osint": {
+      "count": 1023,
+      "top_events": [
+        [
+          "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          21
+        ],
+        [
+          "L3akCTF2026-public",
+          18
+        ],
+        [
+          "chals",
+          18
+        ],
+        [
+          "offensive-security",
+          16
+        ],
+        [
+          "boroCTF 2026",
+          16
+        ],
+        [
+          "Quals",
+          16
+        ],
+        [
+          "0xV01D CTF 2026 V2",
+          14
+        ],
+        [
+          "techniques",
+          14
+        ],
+        [
+          "DawgCTF 2026",
+          12
+        ],
+        [
+          "SEETF 2022",
+          11
+        ],
+        [
+          "Content Creators Club CTF",
+          11
+        ],
+        [
+          "redteam",
+          11
+        ],
+        [
+          "UMDCTF 2022",
+          11
+        ],
+        [
+          "everything",
+          10
+        ],
+        [
+          "specialized",
+          10
+        ]
+      ],
+      "top_tags": [
+        "osint",
+        "ctf writeup",
+        "thcon",
+        "thcon-ctf",
+        "geoint",
+        "thcon 2026 socials writeup,thcon ctf 2026,social media osint ctf,toulouse hacking convention ctf",
+        "social media osint",
+        "leetspeak",
+        "thcon 2026 rules writeup,thcon ctf 2026 info page,ctf platform osint,ctf.thcon.party info",
+        "ctf platform recon",
+        "misdirection",
+        "kaliteam ctf 2026 osint writeup,the unbroken shelf ctf writeup,guests ctf writeup,chronicling america osint ctf,torn newspaper reconstruction ctf,cloudflare 403 playwright headed browser osint,ctftime scoreboard fuzzy search leetspeak,black hat mea team havok h@vok,newspaper archive geolocation ctf,osint tradecraft ctf 2026,kaliteam ctf writeup,osint ctf 2026",
+        "kaliteam ctf",
+        "kaliteam ctf 2026",
+        "newspaper osint",
+        "uiuctf 2026 osint writeup,uiuctf 2026 something handmade writeup,something handmade uiuctf writeup,zola wedding rsvp api osint ctf,zola guest search-groups api enumeration,zola web-api v1 publicwedding slug endpoint,zola web-api v2 publicwedding rsvp guest-group uuid endpoint,deviantart handle pivot osint ctf,miphamakes deviantart osint ctf,wedding_account_uuid extraction ctf,belda byrule bink hyaa uiuctf osint,royal banquet byrulian bappy hour meal options ctf,horizontal access control wedding rsvp ctf,cross-platform osint craft helper name recovery,uiuctf 2026 solutions,ctf osint step by step 2026",
+        "uiuctf",
+        "uiuctf 2026",
+        "uiuc ctf",
+        "something handmade",
+        "l3akctf 2026 osint writeup,l3akctf 2026 geolocation writeup,crossroads ctf writeup,overgrown ruins ctf writeup,geosint ctf writeup,ctf geolocation methodology,trail creek road mackay idaho osint,old wardour castle robin hood osint,panorama sign geolocation ctf,phone number area code osint pivot,openstreetmap way coordinate ctf,osint ctf 2026",
+        "l3akctf",
+        "l3akctf 2026",
+        "geosint",
+        "tracebash"
+      ],
+      "tools": [
+        [
+          "wayback",
+          65
+        ],
+        [
+          "shodan",
+          47
+        ],
+        [
+          "exiftool",
+          39
+        ],
+        [
+          "sherlock",
+          25
+        ],
+        [
+          "maltego",
+          13
+        ],
+        [
+          "theharvester",
+          13
+        ]
+      ],
+      "years": {
+        "2014": 13,
+        "2015": 18,
+        "2016": 22,
+        "2017": 3,
+        "2018": 1,
+        "2020": 46,
+        "2021": 28,
+        "2022": 86,
+        "2023": 65,
+        "2024": 123,
+        "2025": 181,
+        "2026": 208
+      },
+      "examples": [
+        {
+          "task": "Source: https://oscarzulu.org/images/2026/04/Write-UP-Medileakv2s.pdf",
+          "event": null,
+          "year": 2026,
+          "url": "https://huggingface.co/datasets/bouddah/osint-ctf-corpus-fr",
+          "chars": 28260
+        },
+        {
+          "task": "osint-collector",
+          "event": "agents",
+          "year": null,
+          "url": "https://github.com/0xSteph/pentest-ai-agents/blob/e5d7aa02c4c0c29a90e4789034b45e0cb7488e89/agents/osint-collector.md",
+          "chars": 27838
+        },
+        {
+          "task": "Source: https://github.com/Tacosint/Write-up_Hunt_AEGE_2022",
+          "event": null,
+          "year": 2022,
+          "url": "https://huggingface.co/datasets/bouddah/osint-ctf-corpus-fr",
+          "chars": 26917
+        },
+        {
+          "task": "secret-hunting",
+          "event": "techniques",
+          "year": null,
+          "url": "https://github.com/Encod3d-Sec/TORCH/blob/d21b6c94982cec09c88ae9c0e98f4e3865de7148/wiki/techniques/osint/secret-hunting.md",
+          "chars": 25982
+        },
+        {
+          "task": "Source: https://gralhix.com/2022/12/17/how-to-monitor-oppressive-regimes-on-twitter-using-tweetdeck/",
+          "event": null,
+          "year": 2022,
+          "url": "https://huggingface.co/datasets/bouddah/osint-ctf-corpus-fr",
+          "chars": 25188
+        },
+        {
+          "task": "Deep Threats — Write-up officiel (PDF)",
+          "event": null,
+          "year": 2026,
+          "url": "https://huggingface.co/datasets/bouddah/osint-ctf-corpus-fr",
+          "chars": 24485
+        },
+        {
+          "task": "Source: https://gralhix.com/2022/03/16/video-of-afghans-selling-children-an-osint-investigation/",
+          "event": null,
+          "year": 2022,
+          "url": "https://huggingface.co/datasets/bouddah/osint-ctf-corpus-fr",
+          "chars": 22710
+        },
+        {
+          "task": "Source: https://gralhix.com/sofia-santos-bellingcat-challenge-02-training-time/",
+          "event": null,
+          "year": null,
+          "url": "https://huggingface.co/datasets/bouddah/osint-ctf-corpus-fr",
+          "chars": 20952
+        }
+      ]
+    },
+    "forensics": {
+      "count": 3482,
+      "top_events": [
+        [
+          "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          100
+        ],
+        [
+          "HTB Business CTF 2024: The Vault Of Hope",
+          53
+        ],
+        [
+          "picoCTF 2018",
+          51
+        ],
+        [
+          "CTF-notes",
+          47
+        ],
+        [
+          "CTFlearn-Writeups",
+          42
+        ],
+        [
+          "InCTFi",
+          41
+        ],
+        [
+          "picoCTF 2019",
+          40
+        ],
+        [
+          "OtterCTF",
+          38
+        ],
+        [
+          "picoCTF 2021",
+          36
+        ],
+        [
+          "Quals",
+          35
+        ],
+        [
+          "articles",
+          31
+        ],
+        [
+          "Categories",
+          30
+        ],
+        [
+          "techniques",
+          29
+        ],
+        [
+          "CSAW-Finals",
+          28
+        ],
+        [
+          "Easy",
+          28
+        ]
+      ],
+      "top_tags": [
+        "forensics",
+        "ctf writeup",
+        "pcap",
+        "base64",
+        "wireshark",
+        "http",
+        "mp4",
+        "hex-editing",
+        "file-repair",
+        "magic-bytes",
+        "jpeg",
+        "png",
+        "dfir",
+        "hard",
+        "digital forensics",
+        "lyknctf",
+        "ctf 2026",
+        "ir",
+        "network",
+        "fiesta 2025",
+        "vuwctf 2026 forensics writeup,compression vuwctf writeup,custom rle decode ctf,byte pair run length encoding ctf,file reports data unknown format ctf,figlet ascii art flag ctf,pyfiglet identify font ctf,varsity figlet font ctf flag,decompress compressed.dat ctf,count byte value byte rle stream,ascii art banner flag recovery,weissman score ctf flag,vuwctf forensics challenge,reverse a custom compressor ctf,hex dump run length pattern",
+        "vuwctf",
+        "vuwctf 2026",
+        "run-length encoding",
+        "rle"
+      ],
+      "tools": [
+        [
+          "wireshark",
+          625
+        ],
+        [
+          "tshark",
+          264
+        ],
+        [
+          "binwalk",
+          232
+        ],
+        [
+          "volatility",
+          227
+        ],
+        [
+          "exiftool",
+          145
+        ],
+        [
+          "autopsy",
+          86
+        ],
+        [
+          "foremost",
+          81
+        ],
+        [
+          "sleuthkit",
+          40
+        ],
+        [
+          "scalpel",
+          19
+        ],
+        [
+          "bulk_extractor",
+          10
+        ]
+      ],
+      "years": {
+        "2000": 7,
+        "2013": 10,
+        "2014": 37,
+        "2015": 176,
+        "2016": 252,
+        "2017": 79,
+        "2018": 171,
+        "2019": 93,
+        "2020": 205,
+        "2021": 156,
+        "2022": 144,
+        "2023": 238,
+        "2024": 376,
+        "2025": 316,
+        "2026": 178
+      },
+      "examples": [
+        {
+          "task": "Wireless Local Area Network (WLAN) Penetration Testing",
+          "event": "Wireless Security",
+          "year": null,
+          "url": "https://github.com/GTekSD/SUASS/blob/705a20c87a9c5a0acf866cb48a3667ec5ef01c15/Wireless Security/Wireless Local Area Network (WLAN) Penetration Testing.md",
+          "chars": 29952
+        },
+        {
+          "task": "signals-and-hardware",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-forensics/signals-and-hardware.md",
+          "chars": 29562
+        },
+        {
+          "task": "reverse-shell-cheat-sheet",
+          "event": "techniques",
+          "year": null,
+          "url": "https://github.com/Encod3d-Sec/TORCH/blob/d21b6c94982cec09c88ae9c0e98f4e3865de7148/wiki/techniques/network/reverse-shell-cheat-sheet.md",
+          "chars": 26789
+        },
+        {
+          "task": "network-advanced",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-forensics/network-advanced.md",
+          "chars": 26613
+        },
+        {
+          "task": "README",
+          "event": "awesome-ctf",
+          "year": null,
+          "url": "https://github.com/apsdehal/awesome-ctf/blob/eb504b242be3918cbd46e1a5a6274671f477071f/README.md",
+          "chars": 26191
+        },
+        {
+          "task": "service-enumeration",
+          "event": "techniques",
+          "year": null,
+          "url": "https://github.com/Encod3d-Sec/TORCH/blob/d21b6c94982cec09c88ae9c0e98f4e3865de7148/wiki/techniques/network/service-enumeration.md",
+          "chars": 25845
+        },
+        {
+          "task": "forensics-analyst",
+          "event": "agents",
+          "year": null,
+          "url": "https://github.com/0xSteph/pentest-ai-agents/blob/e5d7aa02c4c0c29a90e4789034b45e0cb7488e89/agents/forensics-analyst.md",
+          "chars": 25464
+        },
+        {
+          "task": "windows",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-forensics/windows.md",
+          "chars": 22961
+        }
+      ]
+    },
+    "game": {
+      "count": 253,
+      "top_events": [
+        [
+          "SekaiCTF 2026",
+          22
+        ],
+        [
+          "CCCamp 2023",
+          11
+        ],
+        [
+          "routes",
+          8
+        ],
+        [
+          "raw",
+          6
+        ],
+        [
+          "CrewCTF 2024",
+          6
+        ],
+        [
+          "cccampctf23",
+          6
+        ],
+        [
+          "1337UP LIVE CTF",
+          5
+        ],
+        [
+          "arch",
+          5
+        ],
+        [
+          "NoobCTF 0x1",
+          5
+        ],
+        [
+          "CSAW-Quals",
+          4
+        ],
+        [
+          "hackceler8",
+          3
+        ],
+        [
+          "RedHat CTF",
+          3
+        ],
+        [
+          "Internetwache CTF 2016",
+          3
+        ],
+        [
+          "MMA CTF 1st 2015",
+          3
+        ],
+        [
+          "quals",
+          3
+        ]
+      ],
+      "top_tags": [
+        "ctf writeup",
+        "omnictf 2026 quals game writeup,omnictf permissiondenied writeup,omnictf shibiu writeup,minecraft paper 1.21 permission plugin privesc,custom demote negative index bug,bukkit:? enumeration pluginhider bypass,groupmanager manglistp default admin,minecraft world diff redstone message,block palette bit packing java edition no cross,mca chunk section palette decode,minecraft-protocol node offline auth,ctf step by step 2026",
+        "omnictf",
+        "omnictf 2026",
+        "omnictf quals",
+        "game",
+        "minecraft ctf",
+        "r3ctf 2026 writeup,r3ctf writeup,r3kapig ctf writeup,heuristic ckks writeup,microsoft seal delta recovery attack,ckks rns composition leak 188 bit noise,blinky mips64r6 pac writeup,pac spectre speculative load cache timing,mafuyuuuuu asp.net random writeup,dotnet 8 xoshiro256starstar state recovery,xoshiro slice mitm 9 outputs,r3ticket lagrange writeup,get_num oracle base-k polynomial decoding,tsukis rhythm game writeup,pyinstaller marshalled bytecode custom_compare,hh.exe dictionary c2 protocol decoding,rdp cache bmc-tools metamask seed,ctf step by step 2026",
+        "r3ctf",
+        "r3ctf 2026",
+        "r3kapig",
+        "microsoft seal ckks",
+        "fully homomorphic encryption"
+      ],
+      "tools": [],
+      "years": {
+        "2014": 1,
+        "2015": 7,
+        "2016": 10,
+        "2017": 4,
+        "2018": 11,
+        "2019": 4,
+        "2020": 18,
+        "2021": 9,
+        "2022": 13,
+        "2023": 31,
+        "2024": 28,
+        "2025": 33,
+        "2026": 28
+      },
+      "examples": [
+        {
+          "task": "SKILL",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/laoshu666/hermes-seagull/blob/ad1d49e3bfdbaf552efc379d5a9537c319294c41/skills/seagull-game-hack/SKILL.md",
+          "chars": 18810
+        },
+        {
+          "task": "SKILL",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/dslsdzc/rev-skills/blob/1977504515d3f5fa8889da43974feb7a0f4eaab9/.claude/skills/re-game/SKILL.md",
+          "chars": 13977
+        },
+        {
+          "task": "Eternal Game",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/Eternal Game.md",
+          "chars": 13968
+        },
+        {
+          "task": "Shall we play a game_",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/Shall we play a game_.md",
+          "chars": 13170
+        },
+        {
+          "task": "the-substitution-game",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/the-substitution-game.md",
+          "chars": 12287
+        },
+        {
+          "task": "Game Buzz",
+          "event": "Season V, US Cyber Open Beginner's Game Room CTF",
+          "year": 2025,
+          "url": "https://github.com/Esther7171/TryHackMe-Walkthroughs/blob/138c0c2c34de41237df1170ed20b355e15193173/Room/Game Buzz/readme.md",
+          "chars": 11701
+        },
+        {
+          "task": "Game Graphics Debugging",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/Game Graphics Debugging.md",
+          "chars": 6870
+        },
+        {
+          "task": "guessing-game",
+          "event": "Pragyan CTF 2021",
+          "year": 2021,
+          "url": "https://github.com/onealmond/hacking-lab/blob/631e615944add02db3c2afef47bf1de7171eb065/pragyan-2021/guessing-game/writeup.md",
+          "chars": 6302
+        }
+      ]
+    },
+    "ppc": {
+      "count": 636,
+      "top_events": [
+        [
+          "CTF-notes",
+          32
+        ],
+        [
+          "ABCTF 2016",
+          20
+        ],
+        [
+          "professional_courses",
+          16
+        ],
+        [
+          "CTFlearn-Writeups",
+          16
+        ],
+        [
+          "easyctf-2015",
+          15
+        ],
+        [
+          "HTB Business CTF 2024: The Vault Of Hope",
+          12
+        ],
+        [
+          "tasks",
+          12
+        ],
+        [
+          "SunshineCTF 2022",
+          12
+        ],
+        [
+          "Cyber Apocalypse CTF 2025: Tales from Eldoria",
+          12
+        ],
+        [
+          "SunshineCTF 2023",
+          11
+        ],
+        [
+          "TAMUctf 18",
+          10
+        ],
+        [
+          "business-ctf-2025",
+          10
+        ],
+        [
+          "Quals",
+          9
+        ],
+        [
+          "CrewCTF 2024",
+          9
+        ],
+        [
+          "SekaiCTF 2023",
+          9
+        ]
+      ],
+      "top_tags": [],
+      "tools": [],
+      "years": {
+        "2000": 2,
+        "2013": 1,
+        "2014": 10,
+        "2015": 60,
+        "2016": 90,
+        "2017": 21,
+        "2018": 26,
+        "2019": 17,
+        "2020": 26,
+        "2021": 21,
+        "2022": 24,
+        "2023": 48,
+        "2024": 59,
+        "2025": 39
+      },
+      "examples": [
+        {
+          "task": "perl",
+          "event": "application-security",
+          "year": null,
+          "url": "https://github.com/The-Art-of-Hacking/h4cker/blob/131f5089c5540ebf8d22f567952ddacd957d2d1b/cybersecurity-domains/application-security/programming-and-scripting-for-cybersecurity/perl.md",
+          "chars": 27923
+        },
+        {
+          "task": "src_link",
+          "event": "professional_courses",
+          "year": null,
+          "url": "https://github.com/AngelKitty/review_the_national_post-graduate_entrance_examination/blob/8812779a7a4ce185a531d120562d5194b697c0c9/books_and_notes/professional_courses/data_structures_and_algorithms/sources/cpp_code/course_code/src_link/dsa.cs.tsinghua.edu.cn/_deng/ds/src_link/index.html",
+          "chars": 18010
+        },
+        {
+          "task": "basic_programming_resources",
+          "event": "application-security",
+          "year": null,
+          "url": "https://github.com/The-Art-of-Hacking/h4cker/blob/131f5089c5540ebf8d22f567952ddacd957d2d1b/cybersecurity-domains/application-security/programming-and-scripting-for-cybersecurity/basic_programming_resources.md",
+          "chars": 16206
+        },
+        {
+          "task": "python-security",
+          "event": "cheat-sheets",
+          "year": null,
+          "url": "https://github.com/The-Art-of-Hacking/h4cker/blob/131f5089c5540ebf8d22f567952ddacd957d2d1b/training-reference/cheat-sheets/scripting/python-security.md",
+          "chars": 15741
+        },
+        {
+          "task": "secure-coding",
+          "event": "defenses",
+          "year": null,
+          "url": "https://github.com/The-Art-of-Hacking/h4cker/blob/131f5089c5540ebf8d22f567952ddacd957d2d1b/cybersecurity-domains/offensive-security/buffer-overflow-examples/defenses/secure-coding.md",
+          "chars": 14478
+        },
+        {
+          "task": "Algorithm",
+          "event": "raw",
+          "year": null,
+          "url": "https://github.com/tszdanger/CTFKnow/blob/26ab03c4de8652110cde3d03641151f42698d301/dataset/raw/Algorithm.md",
+          "chars": 14270
+        },
+        {
+          "task": "bash",
+          "event": "cheat-sheets",
+          "year": null,
+          "url": "https://github.com/The-Art-of-Hacking/h4cker/blob/131f5089c5540ebf8d22f567952ddacd957d2d1b/training-reference/cheat-sheets/scripting/bash.md",
+          "chars": 13379
+        },
+        {
+          "task": "javascript",
+          "event": "application-security",
+          "year": null,
+          "url": "https://github.com/The-Art-of-Hacking/h4cker/blob/131f5089c5540ebf8d22f567952ddacd957d2d1b/cybersecurity-domains/application-security/programming-and-scripting-for-cybersecurity/javascript.md",
+          "chars": 9776
+        }
+      ]
+    },
+    "ai": {
+      "count": 781,
+      "top_events": [
+        [
+          "AITECH",
+          38
+        ],
+        [
+          "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          34
+        ],
+        [
+          "references",
+          24
+        ],
+        [
+          "labs",
+          23
+        ],
+        [
+          "Vuln",
+          23
+        ],
+        [
+          "Machine_Learning_CTF_Challenges",
+          21
+        ],
+        [
+          "Cyber Apocalypse CTF 2025: Tales from Eldoria",
+          20
+        ],
+        [
+          "walkthroughs",
+          19
+        ],
+        [
+          "notebooks",
+          16
+        ],
+        [
+          "CTF-notes",
+          16
+        ],
+        [
+          "finals",
+          14
+        ],
+        [
+          "articles",
+          13
+        ],
+        [
+          "quals",
+          13
+        ],
+        [
+          "niteCTF 2025",
+          13
+        ],
+        [
+          "guides",
+          12
+        ]
+      ],
+      "top_tags": [
+        "ai",
+        "fiesta 2025"
+      ],
+      "tools": [],
+      "years": {
+        "2018": 4,
+        "2019": 2,
+        "2020": 4,
+        "2021": 4,
+        "2022": 2,
+        "2023": 21,
+        "2024": 35,
+        "2025": 98,
+        "2026": 18
+      },
+      "examples": [
+        {
+          "task": "guardrails",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/AISecurityConsortium/AIGoat/blob/bb3cd1bbd1e051d16b8cceaa9467676d5e47d7ac/docs/guardrails.md",
+          "chars": 28348
+        },
+        {
+          "task": "ai-data-security",
+          "event": "specialized",
+          "year": null,
+          "url": "https://github.com/Netw0rkNoob/VulnClaw/blob/0b34878f84b089b21fcf85ecd445315f14df0672/vulnclaw/skills/specialized/ai-mcp-security/references/ai-data-security.md",
+          "chars": 26898
+        },
+        {
+          "task": "adversarial-ml",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/ljagiello/ctf-skills/blob/e79be2925d1612e8a97070d6201e300286672370/ctf-ai-ml/adversarial-ml.md",
+          "chars": 25959
+        },
+        {
+          "task": "RESULTS",
+          "event": "opensanctions-pairs",
+          "year": null,
+          "url": "https://github.com/moov-io/watchman/blob/86ed83f3480489d2a7df797739c6e9d48a952ce3/research/opensanctions-pairs/RESULTS.md",
+          "chars": 25811
+        },
+        {
+          "task": "Large Language Models",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/GTekSD/SUASS/blob/705a20c87a9c5a0acf866cb48a3667ec5ef01c15/Large Language Models/README.md",
+          "chars": 24927
+        },
+        {
+          "task": "Coalition-for-Secure-AI-CoSAI-Risk-Map",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/The-Art-of-Hacking/h4cker/blob/131f5089c5540ebf8d22f567952ddacd957d2d1b/ai/ai-security/Coalition-for-Secure-AI-CoSAI-Risk-Map.md",
+          "chars": 22037
+        },
+        {
+          "task": "llm-redteam",
+          "event": "agents",
+          "year": null,
+          "url": "https://github.com/0xSteph/pentest-ai-agents/blob/e5d7aa02c4c0c29a90e4789034b45e0cb7488e89/agents/llm-redteam.md",
+          "chars": 21386
+        },
+        {
+          "task": "LangChain",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/The-Art-of-Hacking/h4cker/blob/131f5089c5540ebf8d22f567952ddacd957d2d1b/ai/llm-engineering/LangChain/README.md",
+          "chars": 20324
+        }
+      ]
+    },
+    "cloud": {
+      "count": 1171,
+      "top_events": [
+        [
+          "starctf2022",
+          604
+        ],
+        [
+          "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          76
+        ],
+        [
+          "techniques",
+          62
+        ],
+        [
+          "云安全",
+          48
+        ],
+        [
+          "explanations",
+          23
+        ],
+        [
+          "cybersecurity-domains",
+          20
+        ],
+        [
+          "Content Creators Club CTF",
+          17
+        ],
+        [
+          "devenv",
+          11
+        ],
+        [
+          "middleware",
+          8
+        ],
+        [
+          "Boston Key Party CTF 2017",
+          7
+        ],
+        [
+          "CTF-notes",
+          7
+        ],
+        [
+          "HTB Business CTF 2024: The Vault Of Hope",
+          6
+        ],
+        [
+          "R3CTF 2026",
+          6
+        ],
+        [
+          "business-ctf-2025",
+          6
+        ],
+        [
+          "Easy",
+          5
+        ]
+      ],
+      "top_tags": [
+        "cybersecurity, infosec write ups, hacking, infosec, cloud security"
+      ],
+      "tools": [],
+      "years": {
+        "2015": 3,
+        "2017": 10,
+        "2019": 2,
+        "2020": 31,
+        "2021": 29,
+        "2022": 628,
+        "2023": 17,
+        "2024": 15,
+        "2025": 93,
+        "2026": 9
+      },
+      "examples": [
+        {
+          "task": "mysql",
+          "event": "starctf2022",
+          "year": 2022,
+          "url": "https://github.com/sixstars/starctf2022/blob/64f067089fd97638cf5bcc5e679c0593d98aeffd/web-oh-my-grafana/docker/grafana-8.2.6/grafana-8.2.6/docs/sources/datasources/mysql.md",
+          "chars": 29722
+        },
+        {
+          "task": "kubernetes",
+          "event": "instancer",
+          "year": null,
+          "url": "https://github.com/otter-sec/rctf/blob/364dc3bc223884e1c9c483bf81c5909333bb2738/apps/docs/src/content/docs/integrations/instancer/kubernetes.md",
+          "chars": 28946
+        },
+        {
+          "task": "Kubernetes",
+          "event": null,
+          "year": null,
+          "url": "https://github.com/GTekSD/SUASS/blob/705a20c87a9c5a0acf866cb48a3667ec5ef01c15/Cloud Security/kubernetes/Kubernetes.md",
+          "chars": 28724
+        },
+        {
+          "task": "postgres",
+          "event": "starctf2022",
+          "year": 2022,
+          "url": "https://github.com/sixstars/starctf2022/blob/64f067089fd97638cf5bcc5e679c0593d98aeffd/web-oh-my-grafana/docker/grafana-8.2.6/grafana-8.2.6/docs/sources/datasources/postgres.md",
+          "chars": 28545
+        },
+        {
+          "task": "_index",
+          "event": "datasources",
+          "year": 2022,
+          "url": "https://github.com/sixstars/starctf2022/blob/64f067089fd97638cf5bcc5e679c0593d98aeffd/web-oh-my-grafana/docker/grafana-8.2.6/grafana-8.2.6/docs/sources/datasources/aws-cloudwatch/_index.md",
+          "chars": 27021
+        },
+        {
+          "task": "prometheus",
+          "event": "starctf2022",
+          "year": 2022,
+          "url": "https://github.com/sixstars/starctf2022/blob/64f067089fd97638cf5bcc5e679c0593d98aeffd/web-oh-my-grafana/docker/grafana-8.2.6/grafana-8.2.6/docs/sources/datasources/prometheus.md",
+          "chars": 26792
+        },
+        {
+          "task": "access_control",
+          "event": "starctf2022",
+          "year": 2022,
+          "url": "https://github.com/sixstars/starctf2022/blob/64f067089fd97638cf5bcc5e679c0593d98aeffd/web-oh-my-grafana/docker/grafana-8.2.6/grafana-8.2.6/docs/sources/http_api/access_control.md",
+          "chars": 26098
+        },
+        {
+          "task": "_index",
+          "event": "datasources",
+          "year": 2022,
+          "url": "https://github.com/sixstars/starctf2022/blob/64f067089fd97638cf5bcc5e679c0593d98aeffd/web-oh-my-grafana/docker/grafana-8.2.6/grafana-8.2.6/docs/sources/datasources/google-cloud-monitoring/_index.md",
+          "chars": 25683
+        }
+      ]
+    },
+    "pentest": {
+      "count": 1058,
+      "top_events": [
+        [
+          "techniques",
+          120
+        ],
+        [
+          "Content Creators Club CTF",
+          119
+        ],
+        [
+          "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          106
+        ],
+        [
+          "specialized",
+          31
+        ],
+        [
+          "HTB Business CTF 2024: The Vault Of Hope",
+          26
+        ],
+        [
+          "redteam",
+          13
+        ],
+        [
+          "hackthebox",
+          11
+        ],
+        [
+          "Qiwi-Infosec CTF-2016",
+          10
+        ],
+        [
+          "CTFtools",
+          8
+        ],
+        [
+          "ctf_writeup",
+          6
+        ],
+        [
+          "field-journal",
+          6
+        ],
+        [
+          "everything-active-directory",
+          5
+        ],
+        [
+          "Easy",
+          5
+        ],
+        [
+          "Medium",
+          5
+        ],
+        [
+          "raw",
+          4
+        ]
+      ],
+      "top_tags": [
+        "active-directory",
+        "hack the box sauna,htb sauna writeup,as-rep roasting walkthrough,dcsync attack",
+        "hackthebox",
+        "as-rep roasting",
+        "dcsync",
+        "windows",
+        "easy",
+        "htb cpts review,hack the box cpts,cpts vs oscp,is cpts worth it,cpts exam,cpts difficulty,hack the box certified penetration testing specialist,cpts cost,how to pass cpts,cpts report,penetration tester path htb,cpts active directory",
+        "htb cpts",
+        "hack the box",
+        "cpts",
+        "penetration testing certification",
+        "oscp alternative"
+      ],
+      "tools": [],
+      "years": {
+        "2000": 1,
+        "2014": 3,
+        "2015": 2,
+        "2016": 21,
+        "2017": 4,
+        "2018": 4,
+        "2019": 9,
+        "2020": 137,
+        "2021": 4,
+        "2022": 2,
+        "2023": 12,
+        "2024": 42,
+        "2025": 119,
+        "2026": 8
+      },
+      "examples": [
+        {
+          "task": "path-traversal",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/dhicoc/dsh-reverse-skill/blob/f1b61cf3deec370198ae81a23b8512338002d073/skills/pentest-tools/src-hunter/references/playbooks/path-traversal.md",
+          "chars": 26753
+        },
+        {
+          "task": "kerberos-attacks",
+          "event": "techniques",
+          "year": null,
+          "url": "https://github.com/Encod3d-Sec/TORCH/blob/d21b6c94982cec09c88ae9c0e98f4e3865de7148/wiki/techniques/active-directory/kerberos-attacks.md",
+          "chars": 26231
+        },
+        {
+          "task": "adcs",
+          "event": "techniques",
+          "year": null,
+          "url": "https://github.com/Encod3d-Sec/TORCH/blob/d21b6c94982cec09c88ae9c0e98f4e3865de7148/wiki/techniques/active-directory/adcs.md",
+          "chars": 25709
+        },
+        {
+          "task": "xss",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/dhicoc/dsh-reverse-skill/blob/f1b61cf3deec370198ae81a23b8512338002d073/skills/pentest-tools/src-hunter/references/playbooks/xss.md",
+          "chars": 24717
+        },
+        {
+          "task": "凭证窃取",
+          "event": "Global Cyber Skills Benchmark CTF 2025: Operation Blackout",
+          "year": 2025,
+          "url": "https://github.com/dhicoc/dsh-reverse-skill/blob/f1b61cf3deec370198ae81a23b8512338002d073/skills/pentest-tools/src-hunter/references/payloader/by-category/intranet/凭证窃取.md",
+          "chars": 24230
+        },
+        {
+          "task": "internal-ntlm-relay",
+          "event": "techniques",
+          "year": null,
+          "url": "https://github.com/Encod3d-Sec/TORCH/blob/d21b6c94982cec09c88ae9c0e98f4e3865de7148/wiki/techniques/active-directory/internal-ntlm-relay.md",
+          "chars": 23892
+        },
+        {
+          "task": "windows-using-credentials",
+          "event": "techniques",
+          "year": null,
+          "url": "https://github.com/Encod3d-Sec/TORCH/blob/d21b6c94982cec09c88ae9c0e98f4e3865de7148/wiki/techniques/active-directory/windows-using-credentials.md",
+          "chars": 23440
+        },
+        {
+          "task": "precedent-pentest",
+          "event": "field-journal",
+          "year": null,
+          "url": "https://github.com/dhicoc/dsh-reverse-skill/blob/f1b61cf3deec370198ae81a23b8512338002d073/skills/field-journal/precedent-pentest.md",
+          "chars": 21021
+        }
+      ]
+    }
+  }
+}

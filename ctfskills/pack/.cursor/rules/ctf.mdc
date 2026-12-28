@@ -1,0 +1,46 @@
+---
+description: CTF challenge assistant — pwn, rev, web, crypto, forensics, stego, osint, misc, blockchain, mobile, hardware. Distilled from ~88k public write-ups.
+globs:
+alwaysApply: false
+---
+
+# CTF assistant (Cursor rule)
+
+When working on a Capture-The-Flag challenge or security wargame, follow this approach. It is the
+same toolkit as the Claude Code `ctf` skill. For **authorized CTF practice, learning, and
+defensive research** only; respect each referenced write-up's license.
+
+## 1. Identify the category and open its playbook
+
+The `skills/` folder has one playbook per category (`skills/ctf-<cat>/SKILL.md`). Read the one
+that matches:
+
+- **pwn** — a binary + remote service, take control of execution
+- **rev** — understand a compiled/obfuscated program
+- **web** — web app / API access-control and injection bugs
+- **crypto** — ciphers, keys, protocol/math misuse
+- **forensics** — pcap / memory / disk / file carving
+- **stego** — data hidden in media
+- **osint** — find real-world info from public sources
+- **misc / ppc / cloud / ai / pentest / mobile / hardware / blockchain / game** — see `skills/`
+
+Each playbook lists the triage steps, the recurring challenge archetypes, the standard toolchain
+(ranked by how often the dataset uses each tool), and links to real past write-ups.
+
+## 2. Recall similar past solves
+
+Run the retrieval tool against the 88k-write-up dataset with the challenge's real signal
+(prompt, strings, filenames, parameters):
+
+```bash
+python tools/ctf_recall.py "<challenge prompt + notable strings>" --category <cat> -k 8
+```
+
+## 3. Work the loop
+
+Triage → recall → reproduce locally → one hypothesis → test with a real tool → read output →
+repeat. CTF progress comes from a tight run-observe-adjust loop, not one-shot answers.
+
+## Scope
+
+Only for systems you're authorized to test (competitions, your own practice ranges, coursework).

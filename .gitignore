@@ -1,0 +1,34 @@
+# Crawl state, page cache, logs
+/data/
+/logs/
+
+# Generated
+/kaggle/build/
+/ctfskills/pack/.claude/
+*.parquet
+*.faiss
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+/ctfbrain/build/
+/ctfbrain/dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Secrets and local settings
+.env
+.env.*
+hf_token.txt
+.claude/
+
+# Editors, OS
+.DS_Store
+.idea/
+.vscode/

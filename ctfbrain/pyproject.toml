@@ -1,0 +1,30 @@
+[project]
+name = "ctf-brain"
+version = "0.2.0"
+description = "Grounded CTF retrieval brain for AI agents: fine-tuned encoder, hybrid FAISS + BM25 search over public write-ups."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "onnxruntime>=1.18",
+    "tokenizers>=0.20",
+    "faiss-cpu>=1.8",
+    "numpy>=1.24",
+    "pyarrow>=16",
+    "huggingface_hub>=0.26",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp[cli]>=1.2,<2"]          # mcp 2.x renamed FastMCP
+
+[project.scripts]
+ctf-brain = "ctf_brain.cli:main"
+ctf-brain-mcp = "ctf_brain.mcp_server:main"
+ctf-brain-daemon = "ctf_brain.daemon:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["ctf_brain*"]

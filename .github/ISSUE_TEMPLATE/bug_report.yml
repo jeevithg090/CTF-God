@@ -1,0 +1,18 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened
+      description: Include the command and the full error. Remove any tokens.
+    validations: { required: true }
+  - type: textarea
+    attributes:
+      label: What you expected
+    validations: { required: true }
+  - type: input
+    attributes:
+      label: Version
+      description: Commit, Python version and operating system
+    validations: { required: true }

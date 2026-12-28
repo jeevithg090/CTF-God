@@ -1,0 +1,3070 @@
+{
+  "generated": "2026-11-11T17:16:59Z",
+  "github_repos": [
+    {
+      "repo": "ctfs/write-ups-2017",
+      "kind": "community",
+      "event_or_team": "CTF community write-ups archive",
+      "stars": 2146,
+      "size_kb": 141635,
+      "license": null,
+      "notes": "Wiki-like CTF write-ups repository, maintained by the community. 2017"
+    },
+    {
+      "repo": "ctfs/write-ups-2015",
+      "kind": "community",
+      "event_or_team": "CTF community write-ups archive",
+      "stars": 2000,
+      "size_kb": 520063,
+      "license": null,
+      "notes": "Wiki-like CTF write-ups repository, maintained by the community. 2015"
+    },
+    {
+      "repo": "ctfs/write-ups-2014",
+      "kind": "community",
+      "event_or_team": "CTF community write-ups archive",
+      "stars": 1858,
+      "size_kb": 804894,
+      "license": null,
+      "notes": "Wiki-like CTF write-ups repository, maintained by the community. 2014"
+    },
+    {
+      "repo": "ctfs/write-ups-2016",
+      "kind": "community",
+      "event_or_team": "CTF community write-ups archive",
+      "stars": 1631,
+      "size_kb": 761333,
+      "license": null,
+      "notes": "Wiki-like CTF write-ups repository, maintained by the community. 2016"
+    },
+    {
+      "repo": "Gallopsled/pwntools-write-ups",
+      "kind": "community",
+      "event_or_team": "pwntools write-ups",
+      "stars": 528,
+      "size_kb": 7830,
+      "license": "MIT",
+      "notes": "A colleciton of CTF write-ups all using pwntools"
+    },
+    {
+      "repo": "ctfs/write-ups-2018",
+      "kind": "community",
+      "event_or_team": "CTF community write-ups archive",
+      "stars": 268,
+      "size_kb": 34718,
+      "license": null,
+      "notes": "Wiki-like CTF write-ups repository, maintained by the community. 2018"
+    },
+    {
+      "repo": "ctfs/write-ups-2013",
+      "kind": "community",
+      "event_or_team": "CTF community write-ups archive",
+      "stars": 232,
+      "size_kb": 33969,
+      "license": null,
+      "notes": "Wiki-like CTF write-ups repository, maintained by the community. 2013"
+    },
+    {
+      "repo": "p4-team/ctf",
+      "kind": "team",
+      "event_or_team": "p4 (Poland)",
+      "stars": 1844,
+      "size_kb": 312462,
+      "license": null,
+      "notes": "Ctf solutions from p4 team"
+    },
+    {
+      "repo": "perfectblue/ctf-writeups",
+      "kind": "team",
+      "event_or_team": "perfect blue",
+      "stars": 701,
+      "size_kb": 341421,
+      "license": null,
+      "notes": "Perfect Blue's CTF Writeups"
+    },
+    {
+      "repo": "balsn/ctf_writeup",
+      "kind": "team",
+      "event_or_team": "Balsn (Taiwan)",
+      "stars": 474,
+      "size_kb": 2126,
+      "license": null,
+      "notes": "CTF writeups from Balsn"
+    },
+    {
+      "repo": "sixstars/ctf",
+      "kind": "team",
+      "event_or_team": "6*7 / Sixstars (*CTF)",
+      "stars": 349,
+      "size_kb": 251957,
+      "license": null,
+      "notes": "A writeup summary for CTF competitions, problems."
+    },
+    {
+      "repo": "HackThisSite/CTF-Writeups",
+      "kind": "team",
+      "event_or_team": "HackThisSite",
+      "stars": 261,
+      "size_kb": 46619,
+      "license": null,
+      "notes": "Things we learned from Capture The Flag hacking competitions we participated in."
+    },
+    {
+      "repo": "solar-wine/writeups",
+      "kind": "team",
+      "event_or_team": "Solar Wine (Hack-A-Sat)",
+      "stars": 260,
+      "size_kb": 41736,
+      "license": null,
+      "notes": "Hack-A-Sat Qualifiers Writeups"
+    },
+    {
+      "repo": "RPISEC/HackTheVote",
+      "kind": "team",
+      "event_or_team": "RPISEC",
+      "stars": 243,
+      "size_kb": 416604,
+      "license": null,
+      "notes": "Handouts, setup scripts, sources, and solutions for challenges from Hack The Vote CTFs"
+    },
+    {
+      "repo": "sixstars/starctf2019",
+      "kind": "team",
+      "event_or_team": "6*7 / Sixstars (*CTF)",
+      "stars": 223,
+      "size_kb": 75397,
+      "license": null,
+      "notes": "official source code of *CTF2019"
+    },
+    {
+      "repo": "smokeleeteveryday/CTF_WRITEUPS",
+      "kind": "team",
+      "event_or_team": "Smoke Leet Everyday",
+      "stars": 192,
+      "size_kb": 15761,
+      "license": null,
+      "notes": "CTF Writeups"
+    },
+    {
+      "repo": "r3kapig/writeup",
+      "kind": "team",
+      "event_or_team": "r3kapig (R3CTF/WCTF)",
+      "stars": 186,
+      "size_kb": 29044,
+      "license": null,
+      "notes": "CTF challenges writeup"
+    },
+    {
+      "repo": "OpenToAllCTF/Tips",
+      "kind": "team",
+      "event_or_team": "OpenToAll",
+      "stars": 153,
+      "size_kb": 26,
+      "license": null,
+      "notes": ":hammer_and_pick: Useful tips by OTA CTF members :hammer_and_pick:"
+    },
+    {
+      "repo": "sixstars/starctf2018",
+      "kind": "team",
+      "event_or_team": "6*7 / Sixstars (*CTF)",
+      "stars": 139,
+      "size_kb": 1760,
+      "license": "MIT",
+      "notes": "Official repository containing files related to *ctf 2018"
+    },
+    {
+      "repo": "theori-io/ctf",
+      "kind": "team",
+      "event_or_team": "Theori",
+      "stars": 133,
+      "size_kb": 33889,
+      "license": null,
+      "notes": "writeup from some ctfs"
+    },
+    {
+      "repo": "Super-Guesser/ctf",
+      "kind": "team",
+      "event_or_team": "Super Guesser",
+      "stars": 114,
+      "size_kb": 5238,
+      "license": null,
+      "notes": "Super Guesser repo"
+    },
+    {
+      "repo": "sixstars/starctf2021",
+      "kind": "team",
+      "event_or_team": "6*7 / Sixstars (*CTF)",
+      "stars": 82,
+      "size_kb": 36368,
+      "license": "MIT",
+      "notes": "Official source code and writeups of *CTF2021"
+    },
+    {
+      "repo": "sixstars/starctf2022",
+      "kind": "team",
+      "event_or_team": "6*7 / Sixstars (*CTF)",
+      "stars": 72,
+      "size_kb": 32953,
+      "license": "MIT",
+      "notes": "Official source code and writeups of *CTF2022"
+    },
+    {
+      "repo": "r3kapig/WCTF-2019",
+      "kind": "team",
+      "event_or_team": "r3kapig (R3CTF/WCTF)",
+      "stars": 54,
+      "size_kb": 1413,
+      "license": "GPL-3.0",
+      "notes": "WCTF 2019 Onsite(Master) Challenge"
+    },
+    {
+      "repo": "TheRomanXpl0it/binary-exploitation-intro",
+      "kind": "team",
+      "event_or_team": "TheRomanXpl0it (TRX-CTF)",
+      "stars": 43,
+      "size_kb": 4056,
+      "license": "BSD-2-Clause",
+      "notes": "A gentle introduction to binary exploitation"
+    },
+    {
+      "repo": "OpenToAllCTF/OTA-University",
+      "kind": "team",
+      "event_or_team": "OpenToAll",
+      "stars": 40,
+      "size_kb": 650,
+      "license": null,
+      "notes": ":books: Official training ground for the OTA CTF team :books:"
+    },
+    {
+      "repo": "blue-lotus/BCTF2018",
+      "kind": "team",
+      "event_or_team": "Blue-Lotus (BCTF)",
+      "stars": 35,
+      "size_kb": 3477,
+      "license": null,
+      "notes": "Blue-Lotus (BCTF) repo"
+    },
+    {
+      "repo": "perfectblue/pbctf-2020-challs",
+      "kind": "team",
+      "event_or_team": "perfect blue",
+      "stars": 35,
+      "size_kb": 126997,
+      "license": null,
+      "notes": "Challenges from pbctf 2020"
+    },
+    {
+      "repo": "sixstars/starctf2023",
+      "kind": "team",
+      "event_or_team": "6*7 / Sixstars (*CTF)",
+      "stars": 34,
+      "size_kb": 6836,
+      "license": null,
+      "notes": "official writeup for starctf2023"
+    },
+    {
+      "repo": "r3kapig/r3ctf-2024",
+      "kind": "team",
+      "event_or_team": "r3kapig (R3CTF/WCTF)",
+      "stars": 33,
+      "size_kb": 52186,
+      "license": null,
+      "notes": "r3kapig (R3CTF/WCTF) repo"
+    },
+    {
+      "repo": "balsn/balsn-ctf-2019",
+      "kind": "team",
+      "event_or_team": "Balsn (Taiwan)",
+      "stars": 26,
+      "size_kb": 11,
+      "license": null,
+      "notes": "Archive of Balsn CTF 2019"
+    },
+    {
+      "repo": "bootplug/writeups",
+      "kind": "team",
+      "event_or_team": "bootplug (Korea)",
+      "stars": 25,
+      "size_kb": 198,
+      "license": "MIT",
+      "notes": "bootplug (Korea) repo"
+    },
+    {
+      "repo": "balsn/balsn-ctf-2022",
+      "kind": "team",
+      "event_or_team": "Balsn (Taiwan)",
+      "stars": 24,
+      "size_kb": 2,
+      "license": null,
+      "notes": "Balsn (Taiwan) repo"
+    },
+    {
+      "repo": "ENOFLAG/writeups",
+      "kind": "team",
+      "event_or_team": "ENOFLAG (Saarland)",
+      "stars": 24,
+      "size_kb": 1920,
+      "license": null,
+      "notes": "ENOFLAG writeups"
+    },
+    {
+      "repo": "SababaSec/ctf-writeups",
+      "kind": "team",
+      "event_or_team": "SababaSec",
+      "stars": 24,
+      "size_kb": 7425,
+      "license": "NOASSERTION",
+      "notes": "Capture The Flag competition challenge write-ups"
+    },
+    {
+      "repo": "TowerofHanoi/ctf-training",
+      "kind": "team",
+      "event_or_team": "Tower of Hanoi (Politecnico Milano)",
+      "stars": 24,
+      "size_kb": 1706,
+      "license": null,
+      "notes": "Repository with the material of the Tower of Hanoi introductory briefings on binary exploitation"
+    },
+    {
+      "repo": "C4T-BuT-S4D/bricsctf-2023-stage1",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 23,
+      "size_kb": 15755,
+      "license": "WTFPL",
+      "notes": "C4T BuT S4D (CTFCup/BRICS+) repo"
+    },
+    {
+      "repo": "ret2school/ctf",
+      "kind": "team",
+      "event_or_team": "ret2school",
+      "stars": 22,
+      "size_kb": 201492,
+      "license": null,
+      "notes": "Our CTF Write-Up / solve scripts"
+    },
+    {
+      "repo": "C4T-BuT-S4D/bricsctf-2024-quals",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 21,
+      "size_kb": 58763,
+      "license": "WTFPL",
+      "notes": "BRICS+ CTF 2024 Quals"
+    },
+    {
+      "repo": "TheRomanXpl0it/TRX-CTF-2025",
+      "kind": "team",
+      "event_or_team": "TheRomanXpl0it (TRX-CTF)",
+      "stars": 20,
+      "size_kb": 75188,
+      "license": null,
+      "notes": "TheRomanXpl0it (TRX-CTF) repo"
+    },
+    {
+      "repo": "TowerofHanoi/ToH-CTF-2025-Challenges",
+      "kind": "team",
+      "event_or_team": "Tower of Hanoi (Politecnico Milano)",
+      "stars": 19,
+      "size_kb": 136338,
+      "license": null,
+      "notes": "This repository contains all the challenges from the ToH CTF 2025, including challenge source files and writeups."
+    },
+    {
+      "repo": "C4T-BuT-S4D/ctfcup-2024-quals",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 17,
+      "size_kb": 28511,
+      "license": "WTFPL",
+      "notes": "C4T BuT S4D (CTFCup/BRICS+) repo"
+    },
+    {
+      "repo": "shellphish/writeups",
+      "kind": "team",
+      "event_or_team": "Shellphish (iCTF)",
+      "stars": 15,
+      "size_kb": 28514,
+      "license": null,
+      "notes": "Shellphish (iCTF) repo"
+    },
+    {
+      "repo": "C4T-BuT-S4D/stay-home-ctf-2022",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 13,
+      "size_kb": 17661,
+      "license": "WTFPL",
+      "notes": "C4T BuT S4D Attack-Defence CTF"
+    },
+    {
+      "repo": "perfectblue/defcon-2018",
+      "kind": "team",
+      "event_or_team": "perfect blue",
+      "stars": 13,
+      "size_kb": 907,
+      "license": null,
+      "notes": "DEFCON 2018 Qualification writeups"
+    },
+    {
+      "repo": "shellphish/ictf20-challenges",
+      "kind": "team",
+      "event_or_team": "Shellphish (iCTF)",
+      "stars": 13,
+      "size_kb": 7015,
+      "license": null,
+      "notes": "Shellphish (iCTF) repo"
+    },
+    {
+      "repo": "r3kapig/WCTF-2020",
+      "kind": "team",
+      "event_or_team": "r3kapig (R3CTF/WCTF)",
+      "stars": 11,
+      "size_kb": 28078,
+      "license": null,
+      "notes": "r3kapig (R3CTF/WCTF) repo"
+    },
+    {
+      "repo": "shellphish/ictf24-challenges-public",
+      "kind": "team",
+      "event_or_team": "Shellphish (iCTF)",
+      "stars": 11,
+      "size_kb": 140703,
+      "license": null,
+      "notes": "Shellphish (iCTF) repo"
+    },
+    {
+      "repo": "Thehackerscrew/CrewCTF-2024-Public",
+      "kind": "team",
+      "event_or_team": "thehackerscrew (CrewCTF)",
+      "stars": 10,
+      "size_kb": 100938,
+      "license": null,
+      "notes": "Public release of CrewCTF 2024 challenge files and solve scripts along with breif writeups"
+    },
+    {
+      "repo": "C4T-BuT-S4D/ctfcup-2023-ad",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 9,
+      "size_kb": 25353,
+      "license": "WTFPL",
+      "notes": "Attack & Defence CTF by C4T BuT S4D"
+    },
+    {
+      "repo": "Thehackerscrew/dCTF",
+      "kind": "team",
+      "event_or_team": "thehackerscrew (CrewCTF)",
+      "stars": 9,
+      "size_kb": 83903,
+      "license": null,
+      "notes": "Writeups for dCTF 2021"
+    },
+    {
+      "repo": "C4T-BuT-S4D/ctfcup-2023-quals",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 8,
+      "size_kb": 152210,
+      "license": "WTFPL",
+      "notes": "C4T BuT S4D (CTFCup/BRICS+) repo"
+    },
+    {
+      "repo": "C4T-BuT-S4D/goldctf-2024",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 8,
+      "size_kb": 14460,
+      "license": "WTFPL",
+      "notes": "The greatest Attack & Defense CTF in the observable universe, written specially for Minin"
+    },
+    {
+      "repo": "C4T-BuT-S4D/stay-home-ctf-2020",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 8,
+      "size_kb": 11709,
+      "license": "WTFPL",
+      "notes": "C4T BuT S4D Attack-Defence CTF"
+    },
+    {
+      "repo": "perfectblue/pbCTF-2021-challs",
+      "kind": "team",
+      "event_or_team": "perfect blue",
+      "stars": 7,
+      "size_kb": 135950,
+      "license": null,
+      "notes": "Challenges from pbctf 2021"
+    },
+    {
+      "repo": "shellphish/ictf23",
+      "kind": "team",
+      "event_or_team": "Shellphish (iCTF)",
+      "stars": 7,
+      "size_kb": 56,
+      "license": null,
+      "notes": "An educational CTF centered about the concept of AI and Cybersecurity"
+    },
+    {
+      "repo": "r3kapig/r3ctf-2026",
+      "kind": "team",
+      "event_or_team": "r3kapig (R3CTF/WCTF)",
+      "stars": 6,
+      "size_kb": 488940,
+      "license": null,
+      "notes": "r3ctf 2026 repo"
+    },
+    {
+      "repo": "Thehackerscrew/eHaCON-CTF-2K21",
+      "kind": "team",
+      "event_or_team": "thehackerscrew (CrewCTF)",
+      "stars": 6,
+      "size_kb": 260,
+      "license": null,
+      "notes": "thehackerscrew (CrewCTF) repo"
+    },
+    {
+      "repo": "cykorteam/cykor_belluminar_2018",
+      "kind": "team",
+      "event_or_team": "CyKor (Korea U.)",
+      "stars": 5,
+      "size_kb": 13750,
+      "license": null,
+      "notes": "Writeups for WCTF/Belluminar 2018"
+    },
+    {
+      "repo": "OpenToAllCTF/Challenges",
+      "kind": "team",
+      "event_or_team": "OpenToAll",
+      "stars": 5,
+      "size_kb": 12,
+      "license": "GPL-2.0",
+      "notes": "Source code for the challenges of CTF events we hosted"
+    },
+    {
+      "repo": "C4T-BuT-S4D/bricsctf-2023-stage2",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 4,
+      "size_kb": 6989,
+      "license": "WTFPL",
+      "notes": "BRICS CTF 2023, Stage 2, Attack Defence"
+    },
+    {
+      "repo": "r3kapig/r3ctf-2025",
+      "kind": "team",
+      "event_or_team": "r3kapig (R3CTF/WCTF)",
+      "stars": 4,
+      "size_kb": 312908,
+      "license": null,
+      "notes": "r3kapig (R3CTF/WCTF) repo"
+    },
+    {
+      "repo": "RPISEC/Writeups",
+      "kind": "team",
+      "event_or_team": "RPISEC",
+      "stars": 4,
+      "size_kb": 1205,
+      "license": null,
+      "notes": "RPISEC repo"
+    },
+    {
+      "repo": "Thehackerscrew/CrewCTF-2022-Challenges",
+      "kind": "team",
+      "event_or_team": "thehackerscrew (CrewCTF)",
+      "stars": 4,
+      "size_kb": 14002,
+      "license": null,
+      "notes": "Upload of all challenges from CrewCTF 2022"
+    },
+    {
+      "repo": "C4T-BuT-S4D/ctfcup-2024-ad",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 3,
+      "size_kb": 4980,
+      "license": "WTFPL",
+      "notes": "C4T BuT S4D (CTFCup/BRICS+) repo"
+    },
+    {
+      "repo": "C4T-BuT-S4D/innoctf-final-10-05-2020",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 3,
+      "size_kb": 3386,
+      "license": "WTFPL",
+      "notes": "InnoCTF School 2020 final A&D CTF by C4T BuT S4D"
+    },
+    {
+      "repo": "C4T-BuT-S4D/m0leCon-2021-writeups",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 3,
+      "size_kb": 629,
+      "license": null,
+      "notes": "Write-ups for m0leCon CTF 2021"
+    },
+    {
+      "repo": "C4T-BuT-S4D/sabantuyctf-2021",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 3,
+      "size_kb": 13716,
+      "license": "WTFPL",
+      "notes": "SabantuyCTF 2021 challenge sources and writeups."
+    },
+    {
+      "repo": "dragonsector/dragonctf2019-sloppy-dev",
+      "kind": "team",
+      "event_or_team": "Dragon Sector",
+      "stars": 3,
+      "size_kb": 12808,
+      "license": "Apache-2.0",
+      "notes": "sloppy-dev challenge by Redford, Dragon CTF 2019 (300 pts, 6 solves)"
+    },
+    {
+      "repo": "shellphish/ictf23-challenges-public",
+      "kind": "team",
+      "event_or_team": "Shellphish (iCTF)",
+      "stars": 3,
+      "size_kb": 241076,
+      "license": null,
+      "notes": "Shellphish (iCTF) repo"
+    },
+    {
+      "repo": "balsn/balsn-ctf-2020",
+      "kind": "team",
+      "event_or_team": "Balsn (Taiwan)",
+      "stars": 2,
+      "size_kb": 2,
+      "license": null,
+      "notes": "Archive of Balsn CTF 2020"
+    },
+    {
+      "repo": "C4T-BuT-S4D/iset-neva-ctf-2019-finals",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 2,
+      "size_kb": 17756,
+      "license": "WTFPL",
+      "notes": "C4T BuT S4D (CTFCup/BRICS+) repo"
+    },
+    {
+      "repo": "C4T-BuT-S4D/nordctf-2019-finals",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 2,
+      "size_kb": 150912,
+      "license": "WTFPL",
+      "notes": "C4T BuT S4D (CTFCup/BRICS+) repo"
+    },
+    {
+      "repo": "ENOFLAG/faustctf2018_jodlgang",
+      "kind": "team",
+      "event_or_team": "ENOFLAG (Saarland)",
+      "stars": 1,
+      "size_kb": 100020,
+      "license": null,
+      "notes": "ENOFLAG (Saarland) repo"
+    },
+    {
+      "repo": "ENOFLAG/ructfe2017_TreasureMap",
+      "kind": "team",
+      "event_or_team": "ENOFLAG (Saarland)",
+      "stars": 1,
+      "size_kb": 528,
+      "license": null,
+      "notes": "ENOFLAG (Saarland) repo"
+    },
+    {
+      "repo": "pwndevils/csaw-esc-19",
+      "kind": "team",
+      "event_or_team": "pwndevils (ASU)",
+      "stars": 1,
+      "size_kb": 354,
+      "license": null,
+      "notes": "CSAW ESC 2019 Writeups"
+    },
+    {
+      "repo": "pwnthemole/ctfs",
+      "kind": "team",
+      "event_or_team": "pwnthem0le",
+      "stars": 1,
+      "size_kb": 15,
+      "license": null,
+      "notes": "A repository containing exploits and tools written during ctfs, to be inspected together with writeups."
+    },
+    {
+      "repo": "balsn/balsn-ctf-2021",
+      "kind": "team",
+      "event_or_team": "Balsn (Taiwan)",
+      "stars": 0,
+      "size_kb": 2,
+      "license": null,
+      "notes": "Archive of Balsn CTF 2021"
+    },
+    {
+      "repo": "C4T-BuT-S4D/bricsctf-2024-finals",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 0,
+      "size_kb": 17373,
+      "license": "WTFPL",
+      "notes": "C4T BuT S4D (CTFCup/BRICS+) repo"
+    },
+    {
+      "repo": "C4T-BuT-S4D/ctf-writeups",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 0,
+      "size_kb": 841,
+      "license": null,
+      "notes": "CTF writeups"
+    },
+    {
+      "repo": "C4T-BuT-S4D/ctfcup-2022-stage2",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 0,
+      "size_kb": 23588,
+      "license": "WTFPL",
+      "notes": "C4T BuT S4D (CTFCup/BRICS+) repo"
+    },
+    {
+      "repo": "C4T-BuT-S4D/ctfcup-2022-stage3-part1",
+      "kind": "team",
+      "event_or_team": "C4T BuT S4D (CTFCup/BRICS+)",
+      "stars": 0,
+      "size_kb": 4698,
+      "license": "WTFPL",
+      "notes": "C4T BuT S4D (CTFCup/BRICS+) repo"
+    },
+    {
+      "repo": "ENOFLAG/ructfe2018_radiowave",
+      "kind": "team",
+      "event_or_team": "ENOFLAG (Saarland)",
+      "stars": 0,
+      "size_kb": 3765,
+      "license": null,
+      "notes": "ENOFLAG (Saarland) repo"
+    },
+    {
+      "repo": "ENOFLAG/ructfe2018_vch",
+      "kind": "team",
+      "event_or_team": "ENOFLAG (Saarland)",
+      "stars": 0,
+      "size_kb": 12,
+      "license": null,
+      "notes": "ENOFLAG (Saarland) repo"
+    },
+    {
+      "repo": "HackademicsForum/ctf-hk",
+      "kind": "team",
+      "event_or_team": "Hackademics Forum",
+      "stars": 0,
+      "size_kb": 2,
+      "license": null,
+      "notes": "Liste de tous les CTF Hackademics"
+    },
+    {
+      "repo": "HackademicsForum/hk-ctf-1",
+      "kind": "team",
+      "event_or_team": "Hackademics Forum",
+      "stars": 0,
+      "size_kb": 1,
+      "license": null,
+      "notes": "Premier CTF Hackademics"
+    },
+    {
+      "repo": "HackademicsForum/hk-ctf-2",
+      "kind": "team",
+      "event_or_team": "Hackademics Forum",
+      "stars": 0,
+      "size_kb": 1,
+      "license": null,
+      "notes": "Deuxi\u00e8me CTF Hackademics"
+    },
+    {
+      "repo": "TheRomanXpl0it/CSAW-ESC-2025",
+      "kind": "team",
+      "event_or_team": "TheRomanXpl0it (TRX-CTF)",
+      "stars": 0,
+      "size_kb": 8476,
+      "license": "MIT",
+      "notes": "Our solves for the CSAW ESC 2025 edition in which we placed first in the European division."
+    },
+    {
+      "repo": "TheRomanXpl0it/TRX-CTF-2026",
+      "kind": "team",
+      "event_or_team": "TheRomanXpl0it (TRX-CTF)",
+      "stars": 0,
+      "size_kb": 188981,
+      "license": null,
+      "notes": "TheRomanXpl0it (TRX-CTF) repo"
+    },
+    {
+      "repo": "google/google-ctf",
+      "kind": "event-official",
+      "event_or_team": "Google CTF",
+      "stars": 5057,
+      "size_kb": 739516,
+      "license": "Apache-2.0",
+      "notes": "Google CTF"
+    },
+    {
+      "repo": "Nautilus-Institute/quals-2022",
+      "kind": "event-official",
+      "event_or_team": "DEF CON CTF (Nautilus Institute)",
+      "stars": 267,
+      "size_kb": 181199,
+      "license": "MIT",
+      "notes": "Source code for the DEF CON 30 CTF Qualifiers."
+    },
+    {
+      "repo": "DownUnderCTF/Challenges_2022_Public",
+      "kind": "event-official",
+      "event_or_team": "DownUnderCTF",
+      "stars": 246,
+      "size_kb": 81582,
+      "license": null,
+      "notes": "Files + Writeups for DownUnderCTF 2022 Challenges"
+    },
+    {
+      "repo": "project-sekai-ctf/sekaictf-2022",
+      "kind": "event-official",
+      "event_or_team": "SekaiCTF (Project Sekai)",
+      "stars": 201,
+      "size_kb": 116150,
+      "license": "AGPL-3.0",
+      "notes": "\ud83c\udfb5 Official source code and writeups for SekaiCTF 2022!"
+    },
+    {
+      "repo": "DownUnderCTF/Challenges_2021_Public",
+      "kind": "event-official",
+      "event_or_team": "DownUnderCTF",
+      "stars": 180,
+      "size_kb": 117185,
+      "license": null,
+      "notes": "Writeups for the challenges from DownUnderCTF 2021"
+    },
+    {
+      "repo": "DownUnderCTF/Challenges_2023_Public",
+      "kind": "event-official",
+      "event_or_team": "DownUnderCTF",
+      "stars": 172,
+      "size_kb": 335245,
+      "license": null,
+      "notes": "Files + Writeups for DownUnderCTF 2023 Challenges"
+    },
+    {
+      "repo": "DownUnderCTF/Challenges_2020_public",
+      "kind": "event-official",
+      "event_or_team": "DownUnderCTF",
+      "stars": 165,
+      "size_kb": 54535,
+      "license": null,
+      "notes": "Files + Writeups for DownUnderCTF 2020 Challenges"
+    },
+    {
+      "repo": "uclaacm/lactf-archive",
+      "kind": "event-official",
+      "event_or_team": "LA CTF (ACM Cyber UCLA)",
+      "stars": 165,
+      "size_kb": 285425,
+      "license": "MIT",
+      "notes": "An archive of past challenges from LA CTF hosted by ACM Cyber at UCLA and Psi Beta Rho."
+    },
+    {
+      "repo": "0ops/ctfs",
+      "kind": "event-official",
+      "event_or_team": "0CTF/TCTF (0ops)",
+      "stars": 149,
+      "size_kb": 130083,
+      "license": "GPL-3.0",
+      "notes": "All ctf challs and scripts (and writeup, maybe) from 0ops."
+    },
+    {
+      "repo": "project-sekai-ctf/sekaictf-2023",
+      "kind": "event-official",
+      "event_or_team": "SekaiCTF (Project Sekai)",
+      "stars": 146,
+      "size_kb": 166746,
+      "license": "AGPL-3.0",
+      "notes": "\ud83c\udfb5 Official source code and writeups for SekaiCTF 2023!"
+    },
+    {
+      "repo": "project-sekai-ctf/sekaictf-2025",
+      "kind": "event-official",
+      "event_or_team": "SekaiCTF (Project Sekai)",
+      "stars": 138,
+      "size_kb": 61087,
+      "license": "AGPL-3.0",
+      "notes": "\ud83c\udfb5 Official source code and writeups for SekaiCTF 2025!"
+    },
+    {
+      "repo": "BSidesSF/ctf-2017-release",
+      "kind": "event-official",
+      "event_or_team": "BSidesSF CTF",
+      "stars": 127,
+      "size_kb": 26481,
+      "license": "MIT",
+      "notes": "BSidesSF CTF 2017 release"
+    },
+    {
+      "repo": "Nautilus-Institute/quals-2023",
+      "kind": "event-official",
+      "event_or_team": "DEF CON CTF (Nautilus Institute)",
+      "stars": 127,
+      "size_kb": 114299,
+      "license": null,
+      "notes": "Source code for the DEF CON 31 CTF Qualifiers."
+    },
+    {
+      "repo": "DownUnderCTF/Challenges_2024_Public",
+      "kind": "event-official",
+      "event_or_team": "DownUnderCTF",
+      "stars": 116,
+      "size_kb": 356517,
+      "license": null,
+      "notes": "Files + Solutions for DownUnderCTF 2024 Challenges"
+    },
+    {
+      "repo": "kitctf/writeups",
+      "kind": "event-official",
+      "event_or_team": "GPN CTF / KITCTFCTF (KIT)",
+      "stars": 116,
+      "size_kb": 43204,
+      "license": null,
+      "notes": "CTF writeups"
+    },
+    {
+      "repo": "DownUnderCTF/Challenges_2025_Public",
+      "kind": "event-official",
+      "event_or_team": "DownUnderCTF",
+      "stars": 113,
+      "size_kb": 348538,
+      "license": null,
+      "notes": "Files + Solutions for DownUnderCTF 2025 Challenges"
+    },
+    {
+      "repo": "justcatthefish/ctf-writeups",
+      "kind": "event-official",
+      "event_or_team": "justCTF",
+      "stars": 99,
+      "size_kb": 75334,
+      "license": null,
+      "notes": "CTF write-ups"
+    },
+    {
+      "repo": "cromulencellc/hackasat-qualifier-2020",
+      "kind": "event-official",
+      "event_or_team": "Hack-A-Sat (Cromulence)",
+      "stars": 96,
+      "size_kb": 171191,
+      "license": "MIT",
+      "notes": "Open source release of challenges and other code used in the Hack-A-Sat Qualifier in 2020."
+    },
+    {
+      "repo": "cromulencellc/hackasat-final-2020",
+      "kind": "event-official",
+      "event_or_team": "Hack-A-Sat (Cromulence)",
+      "stars": 86,
+      "size_kb": 141483,
+      "license": "MIT",
+      "notes": "Open source release of challenges and other code used in the 2020 Hack-a-Sat Final."
+    },
+    {
+      "repo": "project-sekai-ctf/sekaictf-2024",
+      "kind": "event-official",
+      "event_or_team": "SekaiCTF (Project Sekai)",
+      "stars": 86,
+      "size_kb": 484065,
+      "license": "AGPL-3.0",
+      "notes": "\ud83c\udfb5 Official source code and writeups for SekaiCTF 2024!"
+    },
+    {
+      "repo": "Nautilus-Institute/quals-2024",
+      "kind": "event-official",
+      "event_or_team": "DEF CON CTF (Nautilus Institute)",
+      "stars": 75,
+      "size_kb": 94529,
+      "license": "MIT",
+      "notes": "Source code for the DEF CON 32 CTF Qualifiers."
+    },
+    {
+      "repo": "dicegang/dicectf-2023-challenges",
+      "kind": "event-official",
+      "event_or_team": "DiceCTF (DiceGang)",
+      "stars": 73,
+      "size_kb": 56687,
+      "license": "AGPL-3.0",
+      "notes": "All challenges from DiceCTF 2023"
+    },
+    {
+      "repo": "BSidesSF/ctf-2019-release",
+      "kind": "event-official",
+      "event_or_team": "BSidesSF CTF",
+      "stars": 72,
+      "size_kb": 727493,
+      "license": "MIT",
+      "notes": "BSidesSF CTF 2019 release"
+    },
+    {
+      "repo": "cromulencellc/hackasat-qualifier-2021",
+      "kind": "event-official",
+      "event_or_team": "Hack-A-Sat (Cromulence)",
+      "stars": 68,
+      "size_kb": 3118,
+      "license": "MIT",
+      "notes": "Open source release of challenges and other code used in the Hack-A-Sat 2 Qualifier in 2021."
+    },
+    {
+      "repo": "Nautilus-Institute/quals-2025",
+      "kind": "event-official",
+      "event_or_team": "DEF CON CTF (Nautilus Institute)",
+      "stars": 66,
+      "size_kb": 10895,
+      "license": "MIT",
+      "notes": "Source code for the DEF CON 33 CTF Qualifiers."
+    },
+    {
+      "repo": "cromulencellc/hackasat-finals-2023",
+      "kind": "event-official",
+      "event_or_team": "Hack-A-Sat (Cromulence)",
+      "stars": 63,
+      "size_kb": 15382,
+      "license": null,
+      "notes": "Hack-a-Sat 4 2023 - Finals Public Release"
+    },
+    {
+      "repo": "redpwn/redpwnctf-2020-challenges",
+      "kind": "event-official",
+      "event_or_team": "redpwnCTF",
+      "stars": 60,
+      "size_kb": 23007,
+      "license": "AGPL-3.0",
+      "notes": "CTF challenges from redpwnCTF 2020"
+    },
+    {
+      "repo": "Nautilus-Institute/finals-2022",
+      "kind": "event-official",
+      "event_or_team": "DEF CON CTF (Nautilus Institute)",
+      "stars": 56,
+      "size_kb": 19686,
+      "license": "MIT",
+      "notes": "Source code for the DEF CON 30 CTF Finals."
+    },
+    {
+      "repo": "kitctf/nginxpwn",
+      "kind": "event-official",
+      "event_or_team": "GPN CTF / KITCTFCTF (KIT)",
+      "stars": 55,
+      "size_kb": 13192,
+      "license": null,
+      "notes": "Exploitation Training -- CVE-2013-2028: Nginx Stack Based Buffer Overflow"
+    },
+    {
+      "repo": "HeroCTF/HeroCTF_v5",
+      "kind": "event-official",
+      "event_or_team": "HeroCTF",
+      "stars": 50,
+      "size_kb": 111954,
+      "license": null,
+      "notes": "Challenges of the HeroCTF v5 edition."
+    },
+    {
+      "repo": "HeroCTF/HeroCTF_v7",
+      "kind": "event-official",
+      "event_or_team": "HeroCTF",
+      "stars": 49,
+      "size_kb": 56618,
+      "license": null,
+      "notes": "Challenges of the HeroCTF v7 edition."
+    },
+    {
+      "repo": "TeamItaly/TeamItalyCTF-2022",
+      "kind": "event-official",
+      "event_or_team": "TeamItaly CTF",
+      "stars": 46,
+      "size_kb": 57532,
+      "license": "GPL-3.0",
+      "notes": "Source code and documentation for TeamItaly CTF 2022 challenges"
+    },
+    {
+      "repo": "UofTCTF/uoftctf-2026-chals-public",
+      "kind": "event-official",
+      "event_or_team": "UofTCTF",
+      "stars": 44,
+      "size_kb": 298329,
+      "license": null,
+      "notes": "Challenge handouts, source code, and solutions for UofTCTF 2026"
+    },
+    {
+      "repo": "b01lers/b01lers-ctf-2020",
+      "kind": "event-official",
+      "event_or_team": "b01lersCTF (Purdue)",
+      "stars": 42,
+      "size_kb": 242900,
+      "license": null,
+      "notes": "Public release files for b01lers-ctf"
+    },
+    {
+      "repo": "polygl0ts/writeups",
+      "kind": "event-official",
+      "event_or_team": "LakeCTF (EPFL polygl0ts)",
+      "stars": 42,
+      "size_kb": 13234,
+      "license": null,
+      "notes": "CTF writeups"
+    },
+    {
+      "repo": "justcatthefish/justctf-2019",
+      "kind": "event-official",
+      "event_or_team": "justCTF",
+      "stars": 41,
+      "size_kb": 34646,
+      "license": null,
+      "notes": "justCTF 2019 challenges sources"
+    },
+    {
+      "repo": "UofTCTF/uoftctf-2025-chals-public",
+      "kind": "event-official",
+      "event_or_team": "UofTCTF",
+      "stars": 41,
+      "size_kb": 104832,
+      "license": null,
+      "notes": "Challenge handouts, source code, and solutions for UofTCTF 2025"
+    },
+    {
+      "repo": "sigpwny/UIUCTF-2023-Public",
+      "kind": "event-official",
+      "event_or_team": "UIUCTF (SIGPwny)",
+      "stars": 38,
+      "size_kb": 159491,
+      "license": null,
+      "notes": "Challenge source code, official writeups, and infrastructure setup for UIUCTF 2023"
+    },
+    {
+      "repo": "UMD-CSEC/UMDCTF-Public-Challenges",
+      "kind": "event-official",
+      "event_or_team": "UMDCTF",
+      "stars": 38,
+      "size_kb": 1148622,
+      "license": null,
+      "notes": "Public challenges from past UMDCTF competitions"
+    },
+    {
+      "repo": "Crusaders-of-Rust/corCTF-2022-public-challenge-archive",
+      "kind": "event-official",
+      "event_or_team": "corCTF (Crusaders of Rust)",
+      "stars": 37,
+      "size_kb": 251424,
+      "license": "AGPL-3.0",
+      "notes": "public archive for corCTF 2022"
+    },
+    {
+      "repo": "project-sekai-ctf/sekaictf-2026",
+      "kind": "event-official",
+      "event_or_team": "SekaiCTF (Project Sekai)",
+      "stars": 37,
+      "size_kb": 1062794,
+      "license": "AGPL-3.0",
+      "notes": "\ud83c\udfb5 Official source code and writeups for SekaiCTF 2026!"
+    },
+    {
+      "repo": "HeroCTF/HeroCTF_v4",
+      "kind": "event-official",
+      "event_or_team": "HeroCTF",
+      "stars": 36,
+      "size_kb": 262281,
+      "license": null,
+      "notes": "Challenges of the HeroCTF v4 edition."
+    },
+    {
+      "repo": "NUSGreyhats/greyctf23-challs-public",
+      "kind": "event-official",
+      "event_or_team": "GreyCTF (NUS Greyhats)",
+      "stars": 36,
+      "size_kb": 58413,
+      "license": null,
+      "notes": "GreyCTF (NUS Greyhats) repo"
+    },
+    {
+      "repo": "Nautilus-Institute/finals-2025",
+      "kind": "event-official",
+      "event_or_team": "DEF CON CTF (Nautilus Institute)",
+      "stars": 35,
+      "size_kb": 85827,
+      "license": null,
+      "notes": "Source code for the DEF CON 33 CTF Finals."
+    },
+    {
+      "repo": "dicegang/dicectf-2022-challenges",
+      "kind": "event-official",
+      "event_or_team": "DiceCTF (DiceGang)",
+      "stars": 34,
+      "size_kb": 37401,
+      "license": "AGPL-3.0",
+      "notes": "All challenges from DiceCTF 2022"
+    },
+    {
+      "repo": "ImaginaryCTF/ImaginaryCTF-2024-Challenges",
+      "kind": "event-official",
+      "event_or_team": "ImaginaryCTF",
+      "stars": 34,
+      "size_kb": 49626,
+      "license": null,
+      "notes": "Challenges for ImaginaryCTF 2024"
+    },
+    {
+      "repo": "BSidesSF/ctf-2020-release",
+      "kind": "event-official",
+      "event_or_team": "BSidesSF CTF",
+      "stars": 33,
+      "size_kb": 72108,
+      "license": "MIT",
+      "notes": "BSidesSF CTF 2020 release"
+    },
+    {
+      "repo": "justcatthefish/justctf-2020",
+      "kind": "event-official",
+      "event_or_team": "justCTF",
+      "stars": 33,
+      "size_kb": 458167,
+      "license": null,
+      "notes": "justCTF [*] 2020 challenges sources"
+    },
+    {
+      "repo": "les-amateurs/AmateursCTF-Public",
+      "kind": "event-official",
+      "event_or_team": "AmateursCTF",
+      "stars": 33,
+      "size_kb": 305433,
+      "license": null,
+      "notes": "AmateursCTF repo"
+    },
+    {
+      "repo": "ritsec/RITSEC-CTF-2019",
+      "kind": "event-official",
+      "event_or_team": "RITSEC CTF",
+      "stars": 33,
+      "size_kb": 109496,
+      "license": "GPL-3.0",
+      "notes": "Repo to archive the 2019 RITSEC CTF Challenges & Documentation"
+    },
+    {
+      "repo": "cromulencellc/hackasat-finals-2022",
+      "kind": "event-official",
+      "event_or_team": "Hack-A-Sat (Cromulence)",
+      "stars": 32,
+      "size_kb": 21099,
+      "license": null,
+      "notes": "Hack-A-Sat (Cromulence) repo"
+    },
+    {
+      "repo": "redpwn/redpwnctf-2021-challenges",
+      "kind": "event-official",
+      "event_or_team": "redpwnCTF",
+      "stars": 32,
+      "size_kb": 75024,
+      "license": "AGPL-3.0",
+      "notes": "CTF challenges from redpwnCTF 2021"
+    },
+    {
+      "repo": "sigpwny/UIUCTF-2022-Public",
+      "kind": "event-official",
+      "event_or_team": "UIUCTF (SIGPwny)",
+      "stars": 32,
+      "size_kb": 261937,
+      "license": null,
+      "notes": "Challenge source code and deployment scripts for UIUCTF 2022"
+    },
+    {
+      "repo": "cromulencellc/hackasat-final-2021",
+      "kind": "event-official",
+      "event_or_team": "Hack-A-Sat (Cromulence)",
+      "stars": 30,
+      "size_kb": 458206,
+      "license": "MIT",
+      "notes": "Hack-A-Sat (Cromulence) repo"
+    },
+    {
+      "repo": "dicegang/dicectf-quals-2024-challenges",
+      "kind": "event-official",
+      "event_or_team": "DiceCTF (DiceGang)",
+      "stars": 30,
+      "size_kb": 66350,
+      "license": "AGPL-3.0",
+      "notes": "All challenges from DiceCTF Quals 2024"
+    },
+    {
+      "repo": "cromulencellc/hackasat-qualifier-2023",
+      "kind": "event-official",
+      "event_or_team": "Hack-A-Sat (Cromulence)",
+      "stars": 29,
+      "size_kb": 1713,
+      "license": "MIT",
+      "notes": "hackasat-qualifier-2023"
+    },
+    {
+      "repo": "dicegang/hope-2022-challenges",
+      "kind": "event-official",
+      "event_or_team": "DiceCTF (DiceGang)",
+      "stars": 28,
+      "size_kb": 51861,
+      "license": "AGPL-3.0",
+      "notes": "All challenges from DiceCTF @ HOPE 2022"
+    },
+    {
+      "repo": "idekctf/idekctf-2024",
+      "kind": "event-official",
+      "event_or_team": "idekCTF",
+      "stars": 28,
+      "size_kb": 42691,
+      "license": null,
+      "notes": "idekCTF repo"
+    },
+    {
+      "repo": "ImaginaryCTF/ImaginaryCTF-2025-Challenges",
+      "kind": "event-official",
+      "event_or_team": "ImaginaryCTF",
+      "stars": 28,
+      "size_kb": 74001,
+      "license": null,
+      "notes": "Challenges for ImaginaryCTF 2025"
+    },
+    {
+      "repo": "cscosu/buckeyectf-2022-public",
+      "kind": "event-official",
+      "event_or_team": "BuckeyeCTF (OSU)",
+      "stars": 27,
+      "size_kb": 16501,
+      "license": null,
+      "notes": "Source for BuckeyeCTF 2022 challenges"
+    },
+    {
+      "repo": "cscosu/ctf-writeups",
+      "kind": "event-official",
+      "event_or_team": "BuckeyeCTF (OSU)",
+      "stars": 27,
+      "size_kb": 30272,
+      "license": null,
+      "notes": "Write-ups for the Buckeye Bureau of BOF"
+    },
+    {
+      "repo": "idekctf/idekctf-2022",
+      "kind": "event-official",
+      "event_or_team": "idekCTF",
+      "stars": 27,
+      "size_kb": 704829,
+      "license": null,
+      "notes": "Upload of all challenges from idekCTF 2022"
+    },
+    {
+      "repo": "Crusaders-of-Rust/corCTF-2021-public-challenge-archive",
+      "kind": "event-official",
+      "event_or_team": "corCTF (Crusaders of Rust)",
+      "stars": 26,
+      "size_kb": 57038,
+      "license": "AGPL-3.0",
+      "notes": "archive of the released challenges from corCTF 2021"
+    },
+    {
+      "repo": "MasonCompetitiveCyber/PatriotCTF2023",
+      "kind": "event-official",
+      "event_or_team": "PatriotCTF (GMU)",
+      "stars": 26,
+      "size_kb": 119756,
+      "license": null,
+      "notes": "Challenges and writeups for PatriotCTF 2023"
+    },
+    {
+      "repo": "BSidesSF/ctf-2024-release",
+      "kind": "event-official",
+      "event_or_team": "BSidesSF CTF",
+      "stars": 24,
+      "size_kb": 253882,
+      "license": null,
+      "notes": "BSidesSF CTF repo"
+    },
+    {
+      "repo": "HeroCTF/HeroCTF_v3",
+      "kind": "event-official",
+      "event_or_team": "HeroCTF",
+      "stars": 24,
+      "size_kb": 283922,
+      "license": null,
+      "notes": "Challenges of the HeroCTF v3 edition."
+    },
+    {
+      "repo": "BSidesSF/ctf-2022-release",
+      "kind": "event-official",
+      "event_or_team": "BSidesSF CTF",
+      "stars": 23,
+      "size_kb": 130904,
+      "license": "MIT",
+      "notes": "2022 CTF public release"
+    },
+    {
+      "repo": "wani-hackase/wanictf2023-writeup",
+      "kind": "event-official",
+      "event_or_team": "WaniCTF (Osaka U.)",
+      "stars": 23,
+      "size_kb": 2525,
+      "license": "MIT",
+      "notes": "WaniCTF 2023 official writeup & source code"
+    },
+    {
+      "repo": "zer0pts/zer0pts-ctf-2023-public",
+      "kind": "event-official",
+      "event_or_team": "zer0pts CTF",
+      "stars": 23,
+      "size_kb": 21934,
+      "license": null,
+      "notes": "zer0pts CTF repo"
+    },
+    {
+      "repo": "dicegang/dicectf-2021-challenges",
+      "kind": "event-official",
+      "event_or_team": "DiceCTF (DiceGang)",
+      "stars": 22,
+      "size_kb": 23459,
+      "license": "AGPL-3.0",
+      "notes": "DiceCTF 2021 challenge archive"
+    },
+    {
+      "repo": "justcatthefish/justctf-2023",
+      "kind": "event-official",
+      "event_or_team": "justCTF",
+      "stars": 21,
+      "size_kb": 183705,
+      "license": null,
+      "notes": "justCTF 2023 challenges sources"
+    },
+    {
+      "repo": "TeamItaly/TeamItalyCTF-2023",
+      "kind": "event-official",
+      "event_or_team": "TeamItaly CTF",
+      "stars": 21,
+      "size_kb": 64820,
+      "license": "GPL-3.0",
+      "notes": "Source code and documentation for TeamItaly CTF 2023 challenges"
+    },
+    {
+      "repo": "cromulencellc/hackasat-qualifier-2022",
+      "kind": "event-official",
+      "event_or_team": "Hack-A-Sat (Cromulence)",
+      "stars": 20,
+      "size_kb": 58043,
+      "license": "MIT",
+      "notes": "Hack-A-Sat (Cromulence) repo"
+    },
+    {
+      "repo": "HeroCTF/HeroCTF_v6",
+      "kind": "event-official",
+      "event_or_team": "HeroCTF",
+      "stars": 20,
+      "size_kb": 111687,
+      "license": null,
+      "notes": "Challenges of the HeroCTF v6 edition."
+    },
+    {
+      "repo": "BSidesSF/ctf-2025-release",
+      "kind": "event-official",
+      "event_or_team": "BSidesSF CTF",
+      "stars": 19,
+      "size_kb": 682905,
+      "license": null,
+      "notes": "BSidesSF CTF repo"
+    },
+    {
+      "repo": "MasonCompetitiveCyber/PatriotCTF2024",
+      "kind": "event-official",
+      "event_or_team": "PatriotCTF (GMU)",
+      "stars": 19,
+      "size_kb": 152303,
+      "license": null,
+      "notes": "Challenges and writeups for PatriotCTF 2024"
+    },
+    {
+      "repo": "UofTCTF/uoftctf-2024-chals-public",
+      "kind": "event-official",
+      "event_or_team": "UofTCTF",
+      "stars": 19,
+      "size_kb": 57961,
+      "license": null,
+      "notes": "Source code and solutions for UofT's 2024 Capture the Flag Competition."
+    },
+    {
+      "repo": "wani-hackase/wani-writeup",
+      "kind": "event-official",
+      "event_or_team": "WaniCTF (Osaka U.)",
+      "stars": 19,
+      "size_kb": 56032,
+      "license": "MIT",
+      "notes": "CTF solutions from Osaka University CTF team Wani Hackase"
+    },
+    {
+      "repo": "BSidesSF/ctf-2023-release",
+      "kind": "event-official",
+      "event_or_team": "BSidesSF CTF",
+      "stars": 18,
+      "size_kb": 353069,
+      "license": null,
+      "notes": "Released code from BSidesSF CTF 2023"
+    },
+    {
+      "repo": "Crusaders-of-Rust/corCTF-2023-public-challenge-archive",
+      "kind": "event-official",
+      "event_or_team": "corCTF (Crusaders of Rust)",
+      "stars": 18,
+      "size_kb": 288445,
+      "license": "AGPL-3.0",
+      "notes": "public archive for corCTF 2023"
+    },
+    {
+      "repo": "cscosu/buckeyectf-2023-public",
+      "kind": "event-official",
+      "event_or_team": "BuckeyeCTF (OSU)",
+      "stars": 18,
+      "size_kb": 73488,
+      "license": null,
+      "notes": "BuckeyeCTF 2023 Challenges"
+    },
+    {
+      "repo": "NUSGreyhats/welcome-ctf-2021",
+      "kind": "event-official",
+      "event_or_team": "GreyCTF (NUS Greyhats)",
+      "stars": 18,
+      "size_kb": 28541,
+      "license": null,
+      "notes": "Best CTF in August 2021!"
+    },
+    {
+      "repo": "0ops/ctfs-2020",
+      "kind": "event-official",
+      "event_or_team": "0CTF/TCTF (0ops)",
+      "stars": 17,
+      "size_kb": 2692,
+      "license": "GPL-3.0",
+      "notes": "ctfs-2020"
+    },
+    {
+      "repo": "L3AK-TEAM/L3akCTF-2024-public",
+      "kind": "event-official",
+      "event_or_team": "L3akCTF",
+      "stars": 17,
+      "size_kb": 69310,
+      "license": null,
+      "notes": "L3akCTF repo"
+    },
+    {
+      "repo": "NUSGreyhats/greyctf-2022-public",
+      "kind": "event-official",
+      "event_or_team": "GreyCTF (NUS Greyhats)",
+      "stars": 17,
+      "size_kb": 240610,
+      "license": null,
+      "notes": "GreyCTF 2022 challenge source and solution"
+    },
+    {
+      "repo": "sigpwny/UIUCTF-2024-Public",
+      "kind": "event-official",
+      "event_or_team": "UIUCTF (SIGPwny)",
+      "stars": 17,
+      "size_kb": 71441,
+      "license": null,
+      "notes": "Monorepo for challenges, infra, and theming for UIUCTF 2024 (https://2024.uiuc.tf/)"
+    },
+    {
+      "repo": "UMD-CSEC/UMDCTF-2024-Challenges",
+      "kind": "event-official",
+      "event_or_team": "UMDCTF",
+      "stars": 17,
+      "size_kb": 157909,
+      "license": null,
+      "notes": "UMDCTF repo"
+    },
+    {
+      "repo": "Crusaders-of-Rust/corctf-2024-public-challenge-repo",
+      "kind": "event-official",
+      "event_or_team": "corCTF (Crusaders of Rust)",
+      "stars": 16,
+      "size_kb": 97592,
+      "license": "AGPL-3.0",
+      "notes": "corCTF (Crusaders of Rust) repo"
+    },
+    {
+      "repo": "ritsec/RITSEC-CTF-2018",
+      "kind": "event-official",
+      "event_or_team": "RITSEC CTF",
+      "stars": 16,
+      "size_kb": 66920,
+      "license": null,
+      "notes": "Official challenge and writeup repository for RITSEC CTF 2018."
+    },
+    {
+      "repo": "cscosu/buckeyectf-2021",
+      "kind": "event-official",
+      "event_or_team": "BuckeyeCTF (OSU)",
+      "stars": 15,
+      "size_kb": 11501,
+      "license": null,
+      "notes": "BuckeyeCTF 2021 challenges"
+    },
+    {
+      "repo": "NUSGreyhats/greyctf24-challs-public",
+      "kind": "event-official",
+      "event_or_team": "GreyCTF (NUS Greyhats)",
+      "stars": 15,
+      "size_kb": 127413,
+      "license": null,
+      "notes": "GreyCTF (NUS Greyhats) repo"
+    },
+    {
+      "repo": "NUSGreyhats/greyctf25-challs-public",
+      "kind": "event-official",
+      "event_or_team": "GreyCTF (NUS Greyhats)",
+      "stars": 15,
+      "size_kb": 151609,
+      "license": null,
+      "notes": "GreyCTF (NUS Greyhats) repo"
+    },
+    {
+      "repo": "sigpwny/UIUCTF-2021-Public",
+      "kind": "event-official",
+      "event_or_team": "UIUCTF (SIGPwny)",
+      "stars": 15,
+      "size_kb": 179268,
+      "license": null,
+      "notes": "Challenge source code and deployment scripts for UIUCTF 2021"
+    },
+    {
+      "repo": "SunshineCTF/SunshineCTF-2022-Public",
+      "kind": "event-official",
+      "event_or_team": "SunshineCTF",
+      "stars": 15,
+      "size_kb": 1780,
+      "license": "MIT",
+      "notes": "Public release of the challenge repo from SunshineCTF 2022."
+    },
+    {
+      "repo": "BSidesSF/ctf-2026-release",
+      "kind": "event-official",
+      "event_or_team": "BSidesSF CTF",
+      "stars": 14,
+      "size_kb": 370120,
+      "license": null,
+      "notes": "BSidesSF CTF repo"
+    },
+    {
+      "repo": "Nautilus-Institute/finals-2023",
+      "kind": "event-official",
+      "event_or_team": "DEF CON CTF (Nautilus Institute)",
+      "stars": 14,
+      "size_kb": 255,
+      "license": null,
+      "notes": "Source code for the DEF CON 31 CTF Finals."
+    },
+    {
+      "repo": "SunshineCTF/SunshineCTF-2019-Public",
+      "kind": "event-official",
+      "event_or_team": "SunshineCTF",
+      "stars": 14,
+      "size_kb": 149198,
+      "license": "MIT",
+      "notes": "Repository of challenges for SunshineCTF 2019"
+    },
+    {
+      "repo": "wani-hackase/wanictf21spring-writeup",
+      "kind": "event-official",
+      "event_or_team": "WaniCTF (Osaka U.)",
+      "stars": 14,
+      "size_kb": 12253,
+      "license": "MIT",
+      "notes": "WaniCTF'21-spring official writeup & source code"
+    },
+    {
+      "repo": "b01lers/b01lers-ctf-2022",
+      "kind": "event-official",
+      "event_or_team": "b01lersCTF (Purdue)",
+      "stars": 13,
+      "size_kb": 8530,
+      "license": "MIT",
+      "notes": "Public release for b01lers CTF 2022. Thanks for playing!"
+    },
+    {
+      "repo": "ImaginaryCTF/ImaginaryCTF-2023-Challenges",
+      "kind": "event-official",
+      "event_or_team": "ImaginaryCTF",
+      "stars": 13,
+      "size_kb": 75041,
+      "license": null,
+      "notes": "Challenges for ImaginaryCTF 2023"
+    },
+    {
+      "repo": "redpwn/redpwnctf-2019-challenges",
+      "kind": "event-official",
+      "event_or_team": "redpwnCTF",
+      "stars": 13,
+      "size_kb": 81954,
+      "license": "BSD-3-Clause",
+      "notes": "CTF challenges from redpwnCTF 2019"
+    },
+    {
+      "repo": "srdnlen/srdnlenctf-2023_public",
+      "kind": "event-official",
+      "event_or_team": "Srdnlen CTF (Cagliari)",
+      "stars": 13,
+      "size_kb": 89942,
+      "license": null,
+      "notes": "Source code and documentation for Srdnlen CTF 2023 challenges"
+    },
+    {
+      "repo": "0ops/ctfs-2019",
+      "kind": "event-official",
+      "event_or_team": "0CTF/TCTF (0ops)",
+      "stars": 12,
+      "size_kb": 45097,
+      "license": "GPL-3.0",
+      "notes": "ctfs-2019"
+    },
+    {
+      "repo": "b01lers/b01lers-ctf-2023-public",
+      "kind": "event-official",
+      "event_or_team": "b01lersCTF (Purdue)",
+      "stars": 12,
+      "size_kb": 22745,
+      "license": null,
+      "notes": "Contains challenges, write-ups, and deployment configurations from b01lersCTF 2023."
+    },
+    {
+      "repo": "blackb6a/blackb6a-ctf-2023-challenges",
+      "kind": "event-official",
+      "event_or_team": "HKCERT CTF (black bauhinia)",
+      "stars": 12,
+      "size_kb": 420591,
+      "license": null,
+      "notes": "HKCERT CTF (black bauhinia) repo"
+    },
+    {
+      "repo": "L3AK-TEAM/L3akCTF-2025-public",
+      "kind": "event-official",
+      "event_or_team": "L3akCTF",
+      "stars": 12,
+      "size_kb": 260100,
+      "license": null,
+      "notes": "The official L3ak CTF 2025 challenge repo"
+    },
+    {
+      "repo": "NUSGreyhats/xctf-2016-quals-challenges",
+      "kind": "event-official",
+      "event_or_team": "GreyCTF (NUS Greyhats)",
+      "stars": 12,
+      "size_kb": 14710,
+      "license": null,
+      "notes": "X-CTF 2016 Qualifiers Challenges Source"
+    },
+    {
+      "repo": "wani-hackase/wanictf2024-writeup",
+      "kind": "event-official",
+      "event_or_team": "WaniCTF (Osaka U.)",
+      "stars": 12,
+      "size_kb": 25817,
+      "license": "MIT",
+      "notes": "WaniCTF 2024 official writeup & source code"
+    },
+    {
+      "repo": "BSidesSF/ctf-2021-release",
+      "kind": "event-official",
+      "event_or_team": "BSidesSF CTF",
+      "stars": 11,
+      "size_kb": 64175,
+      "license": "MIT",
+      "notes": "Public release of BSidesSF 2021 Challenges"
+    },
+    {
+      "repo": "dicegang/dicectf-quals-2025-challenges",
+      "kind": "event-official",
+      "event_or_team": "DiceCTF (DiceGang)",
+      "stars": 11,
+      "size_kb": 248667,
+      "license": "AGPL-3.0",
+      "notes": "All challenges from DiceCTF Quals 2025"
+    },
+    {
+      "repo": "L3AK-TEAM/L3akCTF2026-public",
+      "kind": "event-official",
+      "event_or_team": "L3akCTF",
+      "stars": 11,
+      "size_kb": 395203,
+      "license": "MIT",
+      "notes": "L3akCTF repo"
+    },
+    {
+      "repo": "SunshineCTF/SunshineCTF-2017-Public",
+      "kind": "event-official",
+      "event_or_team": "SunshineCTF",
+      "stars": 11,
+      "size_kb": 6727,
+      "license": null,
+      "notes": "Public release of the sources for SunshineCTF 2017 challenges"
+    },
+    {
+      "repo": "0ops/ctfs-2021",
+      "kind": "event-official",
+      "event_or_team": "0CTF/TCTF (0ops)",
+      "stars": 10,
+      "size_kb": 22,
+      "license": "GPL-3.0",
+      "notes": "0CTF/TCTF (0ops) repo"
+    },
+    {
+      "repo": "b01lers/b01lers-ctf-2021",
+      "kind": "event-official",
+      "event_or_team": "b01lersCTF (Purdue)",
+      "stars": 10,
+      "size_kb": 18203,
+      "license": "MIT",
+      "notes": "Public release for b01lers CTF 2021. Thanks for playing!"
+    },
+    {
+      "repo": "blackb6a/hkcert-ctf-2021-challenges",
+      "kind": "event-official",
+      "event_or_team": "HKCERT CTF (black bauhinia)",
+      "stars": 10,
+      "size_kb": 90957,
+      "license": null,
+      "notes": "HKCERT CTF (black bauhinia) repo"
+    },
+    {
+      "repo": "UMBCCyberDawgs/dawgctf-sp25",
+      "kind": "event-official",
+      "event_or_team": "DawgCTF (UMBC)",
+      "stars": 10,
+      "size_kb": 68891,
+      "license": "MIT",
+      "notes": "This is the official repository for files needed to complete certain challenges for DawgCTF Spring 2025."
+    },
+    {
+      "repo": "wani-hackase/wanictf2020-writeup",
+      "kind": "event-official",
+      "event_or_team": "WaniCTF (Osaka U.)",
+      "stars": 10,
+      "size_kb": 5261,
+      "license": "MIT",
+      "notes": "WaniCTF 2020 official writeup & source code"
+    },
+    {
+      "repo": "b01lers/b01lers-ctf-2024-public",
+      "kind": "event-official",
+      "event_or_team": "b01lersCTF (Purdue)",
+      "stars": 9,
+      "size_kb": 72991,
+      "license": "MIT",
+      "notes": "Public release of b01lersCTF 2024 challenges"
+    },
+    {
+      "repo": "justcatthefish/justctf-2025",
+      "kind": "event-official",
+      "event_or_team": "justCTF",
+      "stars": 9,
+      "size_kb": 43338,
+      "license": null,
+      "notes": "justCTF repo"
+    },
+    {
+      "repo": "NUSGreyhats/greyctf26-challs-public",
+      "kind": "event-official",
+      "event_or_team": "GreyCTF (NUS Greyhats)",
+      "stars": 9,
+      "size_kb": 317487,
+      "license": null,
+      "notes": "Best ctf of 2026"
+    },
+    {
+      "repo": "SunshineCTF/SunshineCTF-2021-Public",
+      "kind": "event-official",
+      "event_or_team": "SunshineCTF",
+      "stars": 9,
+      "size_kb": 92966,
+      "license": "MIT",
+      "notes": "Public release of the challenge repo from SunshineCTF 2021."
+    },
+    {
+      "repo": "SunshineCTF/SunshineCTF-2025-Public",
+      "kind": "event-official",
+      "event_or_team": "SunshineCTF",
+      "stars": 9,
+      "size_kb": 189896,
+      "license": "MIT",
+      "notes": "Public release of challenge source/writeups/solve scripts"
+    },
+    {
+      "repo": "b01lers/b01lers-ctf-2025-public",
+      "kind": "event-official",
+      "event_or_team": "b01lersCTF (Purdue)",
+      "stars": 8,
+      "size_kb": 79162,
+      "license": "MIT",
+      "notes": "Public repository for b01lersCTF 2025 challenges."
+    },
+    {
+      "repo": "Crusaders-of-Rust/corctf-2025-public-challenge-repo",
+      "kind": "event-official",
+      "event_or_team": "corCTF (Crusaders of Rust)",
+      "stars": 8,
+      "size_kb": 293372,
+      "license": "AGPL-3.0",
+      "notes": "corCTF 2025 archive"
+    },
+    {
+      "repo": "HeroCTF/HeroCTF_v2",
+      "kind": "event-official",
+      "event_or_team": "HeroCTF",
+      "stars": 8,
+      "size_kb": 5706,
+      "license": null,
+      "notes": "Challenges of the HeroCTF v2 edition."
+    },
+    {
+      "repo": "ImaginaryCTF/ImaginaryCTF-2022-Challenges",
+      "kind": "event-official",
+      "event_or_team": "ImaginaryCTF",
+      "stars": 8,
+      "size_kb": 90817,
+      "license": null,
+      "notes": "Challenge archive for ImaginaryCTF 2022. Challenges can be found at https://2022.imaginaryctf.org."
+    },
+    {
+      "repo": "Nautilus-Institute/finals-2024",
+      "kind": "event-official",
+      "event_or_team": "DEF CON CTF (Nautilus Institute)",
+      "stars": 8,
+      "size_kb": 2058,
+      "license": "MIT",
+      "notes": "Source code for the DEF CON 32 CTF Finals."
+    },
+    {
+      "repo": "polygl0ts/lakectf-22-23-public",
+      "kind": "event-official",
+      "event_or_team": "LakeCTF (EPFL polygl0ts)",
+      "stars": 8,
+      "size_kb": 40749,
+      "license": null,
+      "notes": "CTF Challenges used for LakeCTF Qualifications and Finals 2022"
+    },
+    {
+      "repo": "SunshineCTF/SunshineCTF-2020-Public",
+      "kind": "event-official",
+      "event_or_team": "SunshineCTF",
+      "stars": 8,
+      "size_kb": 8713,
+      "license": "MIT",
+      "notes": "Public release of the challenge repo from SunshineCTF 2020."
+    },
+    {
+      "repo": "blackb6a/hkcert-ctf-2023-challenges",
+      "kind": "event-official",
+      "event_or_team": "HKCERT CTF (black bauhinia)",
+      "stars": 7,
+      "size_kb": 46464,
+      "license": null,
+      "notes": "HKCERT CTF (black bauhinia) repo"
+    },
+    {
+      "repo": "dicegang/dicectf-quals-2026-challenges",
+      "kind": "event-official",
+      "event_or_team": "DiceCTF (DiceGang)",
+      "stars": 7,
+      "size_kb": 117654,
+      "license": "AGPL-3.0",
+      "notes": "All challenges from DiceCTF Quals 2026"
+    },
+    {
+      "repo": "L3AK-TEAM/ctf-writeups",
+      "kind": "event-official",
+      "event_or_team": "L3akCTF",
+      "stars": 7,
+      "size_kb": 2850,
+      "license": null,
+      "notes": "This repository contains our write ups from different ctf events. Though its not well maintained, check l3ak.team for more recent writeups !"
+    },
+    {
+      "repo": "MasonCompetitiveCyber/PatriotCTF2022-Public",
+      "kind": "event-official",
+      "event_or_team": "PatriotCTF (GMU)",
+      "stars": 7,
+      "size_kb": 251174,
+      "license": null,
+      "notes": "Challenges and writeups for PatriotCTF 2022"
+    },
+    {
+      "repo": "redpwn/picoCTF-2019",
+      "kind": "event-official",
+      "event_or_team": "redpwnCTF",
+      "stars": 7,
+      "size_kb": 1301,
+      "license": "BSD-3-Clause",
+      "notes": "redpwn's writeups for picoCTF 2019"
+    },
+    {
+      "repo": "srdnlen/srdnlenctf-2025_public",
+      "kind": "event-official",
+      "event_or_team": "Srdnlen CTF (Cagliari)",
+      "stars": 7,
+      "size_kb": 94137,
+      "license": null,
+      "notes": "Source code and documentation for Srdnlen CTF 2025 challenges"
+    },
+    {
+      "repo": "srdnlen/srdnlenctf-2026_public",
+      "kind": "event-official",
+      "event_or_team": "Srdnlen CTF (Cagliari)",
+      "stars": 7,
+      "size_kb": 94681,
+      "license": null,
+      "notes": "Source code and documentation for Srdnlen CTF 2026 Quals challenges"
+    },
+    {
+      "repo": "UofTCTF/uoftctf-2023",
+      "kind": "event-official",
+      "event_or_team": "UofTCTF",
+      "stars": 7,
+      "size_kb": 34018,
+      "license": null,
+      "notes": "Solutions for UofT's 2023 Capture the Flag Competition."
+    },
+    {
+      "repo": "zer0pts/zer0pts-CTF-2022-Public",
+      "kind": "event-official",
+      "event_or_team": "zer0pts CTF",
+      "stars": 7,
+      "size_kb": 47998,
+      "license": null,
+      "notes": "zer0pts CTF repo"
+    },
+    {
+      "repo": "blackb6a/hkcert-ctf-2022-training",
+      "kind": "event-official",
+      "event_or_team": "HKCERT CTF (black bauhinia)",
+      "stars": 6,
+      "size_kb": 3450,
+      "license": null,
+      "notes": "Writeup for the training question in HKCERT CTF 2022"
+    },
+    {
+      "repo": "cscosu/buckeyectf-2024-public",
+      "kind": "event-official",
+      "event_or_team": "BuckeyeCTF (OSU)",
+      "stars": 6,
+      "size_kb": 38606,
+      "license": null,
+      "notes": "BuckeyeCTF 2024 Challenges"
+    },
+    {
+      "repo": "NUSGreyhats/greycademy25-challs-public",
+      "kind": "event-official",
+      "event_or_team": "GreyCTF (NUS Greyhats)",
+      "stars": 6,
+      "size_kb": 31652,
+      "license": null,
+      "notes": "GreyCTF (NUS Greyhats) repo"
+    },
+    {
+      "repo": "NUSGreyhats/welcome-ctf-2023-public",
+      "kind": "event-official",
+      "event_or_team": "GreyCTF (NUS Greyhats)",
+      "stars": 6,
+      "size_kb": 93240,
+      "license": "MIT",
+      "notes": "challenges from the best beginner-friendly ctf held in august 2023"
+    },
+    {
+      "repo": "srdnlen/srdnlenctf-2022_public",
+      "kind": "event-official",
+      "event_or_team": "Srdnlen CTF (Cagliari)",
+      "stars": 6,
+      "size_kb": 39519,
+      "license": null,
+      "notes": "Source code and documentation for Srdnlen CTF 2022 challenges"
+    },
+    {
+      "repo": "SunshineCTF/SunshineCTF-2024-Public",
+      "kind": "event-official",
+      "event_or_team": "SunshineCTF",
+      "stars": 6,
+      "size_kb": 22366,
+      "license": "MIT",
+      "notes": "Public release of challenge source/writeups/solve scripts"
+    },
+    {
+      "repo": "wani-hackase/wanictf2021-writeup",
+      "kind": "event-official",
+      "event_or_team": "WaniCTF (Osaka U.)",
+      "stars": 6,
+      "size_kb": 11705,
+      "license": "MIT",
+      "notes": "WaniCTF 2021 official writeup & source code"
+    },
+    {
+      "repo": "blackb6a/hkcert-ctf-2023-training",
+      "kind": "event-official",
+      "event_or_team": "HKCERT CTF (black bauhinia)",
+      "stars": 5,
+      "size_kb": 5501,
+      "license": null,
+      "notes": "HKCERT CTF (black bauhinia) repo"
+    },
+    {
+      "repo": "blackb6a/hkcert-ctf-2024-training",
+      "kind": "event-official",
+      "event_or_team": "HKCERT CTF (black bauhinia)",
+      "stars": 5,
+      "size_kb": 5500,
+      "license": null,
+      "notes": "HKCERT CTF (black bauhinia) repo"
+    },
+    {
+      "repo": "hitconctf/ctf2022.hitcon.org",
+      "kind": "event-official",
+      "event_or_team": "HITCON CTF",
+      "stars": 5,
+      "size_kb": 33009,
+      "license": null,
+      "notes": "HITCON CTF repo"
+    },
+    {
+      "repo": "sigpwny/UIUCTF-2025-Public",
+      "kind": "event-official",
+      "event_or_team": "UIUCTF (SIGPwny)",
+      "stars": 5,
+      "size_kb": 350947,
+      "license": null,
+      "notes": "Monorepo for challenges, infra, and theming for UIUCTF 2025 (https://2025.uiuc.tf/)"
+    },
+    {
+      "repo": "SunshineCTF/SunshineCTF-2018-Public",
+      "kind": "event-official",
+      "event_or_team": "SunshineCTF",
+      "stars": 5,
+      "size_kb": 314945,
+      "license": null,
+      "notes": "Public release of the sources for SunshineCTF 2018 challenges"
+    },
+    {
+      "repo": "b01lers/writeups",
+      "kind": "event-official",
+      "event_or_team": "b01lersCTF (Purdue)",
+      "stars": 4,
+      "size_kb": 588,
+      "license": null,
+      "notes": "b01lersCTF (Purdue) repo"
+    },
+    {
+      "repo": "blackb6a/hkcert-ctf-2022-challenges",
+      "kind": "event-official",
+      "event_or_team": "HKCERT CTF (black bauhinia)",
+      "stars": 4,
+      "size_kb": 264093,
+      "license": null,
+      "notes": "HKCERT CTF (black bauhinia) repo"
+    },
+    {
+      "repo": "BSidesSF/ctf-2018-release",
+      "kind": "event-official",
+      "event_or_team": "BSidesSF CTF",
+      "stars": 4,
+      "size_kb": 29426,
+      "license": "MIT",
+      "notes": "BSidesSF CTF 2018 release"
+    },
+    {
+      "repo": "hitconctf/ctf2020.hitcon.org",
+      "kind": "event-official",
+      "event_or_team": "HITCON CTF",
+      "stars": 4,
+      "size_kb": 1235,
+      "license": null,
+      "notes": "HITCON CTF repo"
+    },
+    {
+      "repo": "justcatthefish/justctf-2022",
+      "kind": "event-official",
+      "event_or_team": "justCTF",
+      "stars": 4,
+      "size_kb": 30347,
+      "license": null,
+      "notes": "justCTF repo"
+    },
+    {
+      "repo": "kitctf/writeups-plaidctf15",
+      "kind": "event-official",
+      "event_or_team": "GPN CTF / KITCTFCTF (KIT)",
+      "stars": 4,
+      "size_kb": 2177,
+      "license": null,
+      "notes": "GPN CTF / KITCTFCTF (KIT) repo"
+    },
+    {
+      "repo": "osusec/ctf",
+      "kind": "event-official",
+      "event_or_team": "DamCTF (OSUSEC)",
+      "stars": 4,
+      "size_kb": 22,
+      "license": null,
+      "notes": "OSUSEC CTF Tools, Writeups, etc."
+    },
+    {
+      "repo": "SunshineCTF/SunshineCTF-2023-Public",
+      "kind": "event-official",
+      "event_or_team": "SunshineCTF",
+      "stars": 4,
+      "size_kb": 2105,
+      "license": "MIT",
+      "notes": "Public release of the challenge repo from SunshineCTF 2023."
+    },
+    {
+      "repo": "UofTCTF/write-ups",
+      "kind": "event-official",
+      "event_or_team": "UofTCTF",
+      "stars": 4,
+      "size_kb": 5382,
+      "license": null,
+      "notes": "https://uoftctf.org/posts/"
+    },
+    {
+      "repo": "blackb6a/hkcert-ctf-2024-challenges-public",
+      "kind": "event-official",
+      "event_or_team": "HKCERT CTF (black bauhinia)",
+      "stars": 3,
+      "size_kb": 140090,
+      "license": null,
+      "notes": "HKCERT CTF (black bauhinia) repo"
+    },
+    {
+      "repo": "blackb6a/hkcert-ctf-2026-training",
+      "kind": "event-official",
+      "event_or_team": "HKCERT CTF (black bauhinia)",
+      "stars": 3,
+      "size_kb": 5501,
+      "license": null,
+      "notes": "HKCERT CTF (black bauhinia) repo"
+    },
+    {
+      "repo": "cscosu/buckeyectf-2025-public",
+      "kind": "event-official",
+      "event_or_team": "BuckeyeCTF (OSU)",
+      "stars": 3,
+      "size_kb": 18146,
+      "license": null,
+      "notes": "BuckeyeCTF 2025 Challenges"
+    },
+    {
+      "repo": "idekctf/idekctf-2021",
+      "kind": "event-official",
+      "event_or_team": "idekCTF",
+      "stars": 3,
+      "size_kb": 35117,
+      "license": null,
+      "notes": "Upload of all challenges from idekCTF 2021"
+    },
+    {
+      "repo": "kitctf/archive",
+      "kind": "event-official",
+      "event_or_team": "GPN CTF / KITCTFCTF (KIT)",
+      "stars": 3,
+      "size_kb": 120,
+      "license": null,
+      "notes": "Archive of old CTF challenges and their solutions"
+    },
+    {
+      "repo": "NUSGreyhats/welcome-ctf-2022-public",
+      "kind": "event-official",
+      "event_or_team": "GreyCTF (NUS Greyhats)",
+      "stars": 3,
+      "size_kb": 339902,
+      "license": null,
+      "notes": "GreyCTF (NUS Greyhats) repo"
+    },
+    {
+      "repo": "polygl0ts/lakectf-25-26-public",
+      "kind": "event-official",
+      "event_or_team": "LakeCTF (EPFL polygl0ts)",
+      "stars": 3,
+      "size_kb": 310753,
+      "license": null,
+      "notes": "The challenges for LakeCTF 2025-2026 quals and finals"
+    },
+    {
+      "repo": "srdnlen/ctf-writeups",
+      "kind": "event-official",
+      "event_or_team": "Srdnlen CTF (Cagliari)",
+      "stars": 3,
+      "size_kb": 1514,
+      "license": null,
+      "notes": "Writeups for the Capture The Flag tasks played by Srdnlen"
+    },
+    {
+      "repo": "zer0pts/zer0pts-CTF-2020",
+      "kind": "event-official",
+      "event_or_team": "zer0pts CTF",
+      "stars": 3,
+      "size_kb": 27366,
+      "license": null,
+      "notes": "zer0pts CTF repo"
+    },
+    {
+      "repo": "hitconctf/ctf2023.hitcon.org",
+      "kind": "event-official",
+      "event_or_team": "HITCON CTF",
+      "stars": 2,
+      "size_kb": 1071,
+      "license": null,
+      "notes": "HITCON CTF repo"
+    },
+    {
+      "repo": "justcatthefish/justctf-2024",
+      "kind": "event-official",
+      "event_or_team": "justCTF",
+      "stars": 2,
+      "size_kb": 182268,
+      "license": null,
+      "notes": "justCTF repo"
+    },
+    {
+      "repo": "kitctf/gpn-pwnable",
+      "kind": "event-official",
+      "event_or_team": "GPN CTF / KITCTFCTF (KIT)",
+      "stars": 2,
+      "size_kb": 492,
+      "license": null,
+      "notes": "Source for the adDOCtive pwnable at the GPN15 CTF"
+    },
+    {
+      "repo": "NUSGreyhats/SecWed-MiniCTF-2021",
+      "kind": "event-official",
+      "event_or_team": "GreyCTF (NUS Greyhats)",
+      "stars": 2,
+      "size_kb": 21,
+      "license": null,
+      "notes": "Mini CTF for Security Wednesday 2021"
+    },
+    {
+      "repo": "NUSGreyhats/welcome-ctf-2024-public",
+      "kind": "event-official",
+      "event_or_team": "GreyCTF (NUS Greyhats)",
+      "stars": 2,
+      "size_kb": 32919,
+      "license": null,
+      "notes": "GreyCTF (NUS Greyhats) repo"
+    },
+    {
+      "repo": "srdnlen/srdnlenctf-2025-finals_public",
+      "kind": "event-official",
+      "event_or_team": "Srdnlen CTF (Cagliari)",
+      "stars": 2,
+      "size_kb": 107348,
+      "license": null,
+      "notes": "Source code and documentation for Srdnlen CTF 2025 Finals challenges"
+    },
+    {
+      "repo": "uclaacm/ctf-after-dark-f22",
+      "kind": "event-official",
+      "event_or_team": "LA CTF (ACM Cyber UCLA)",
+      "stars": 2,
+      "size_kb": 138038,
+      "license": null,
+      "notes": "LA CTF (ACM Cyber UCLA) repo"
+    },
+    {
+      "repo": "uclaacm/ctf-after-dark-w23",
+      "kind": "event-official",
+      "event_or_team": "LA CTF (ACM Cyber UCLA)",
+      "stars": 2,
+      "size_kb": 10464,
+      "license": null,
+      "notes": "Challenges for CTF After Dark W23."
+    },
+    {
+      "repo": "b01lers/b01lers-ctf-2026-public",
+      "kind": "event-official",
+      "event_or_team": "b01lersCTF (Purdue)",
+      "stars": 1,
+      "size_kb": 120116,
+      "license": "MIT",
+      "notes": "Public repository for b01lersCTF 2026 challenges."
+    },
+    {
+      "repo": "blackb6a/hkcert-ctf-2024-challenges-finals-attachments",
+      "kind": "event-official",
+      "event_or_team": "HKCERT CTF (black bauhinia)",
+      "stars": 1,
+      "size_kb": 3832,
+      "license": null,
+      "notes": "HKCERT CTF (black bauhinia) repo"
+    },
+    {
+      "repo": "blackb6a/hkoscon-2023-challenges",
+      "kind": "event-official",
+      "event_or_team": "HKCERT CTF (black bauhinia)",
+      "stars": 1,
+      "size_kb": 9,
+      "license": null,
+      "notes": "HKCERT CTF (black bauhinia) repo"
+    },
+    {
+      "repo": "hitconctf/ctf2019.hitcon.org",
+      "kind": "event-official",
+      "event_or_team": "HITCON CTF",
+      "stars": 1,
+      "size_kb": 1065,
+      "license": null,
+      "notes": "HITCON CTF repo"
+    },
+    {
+      "repo": "hitconctf/ctf2025.hitcon.org",
+      "kind": "event-official",
+      "event_or_team": "HITCON CTF",
+      "stars": 1,
+      "size_kb": 1362,
+      "license": null,
+      "notes": "HITCON CTF repo"
+    },
+    {
+      "repo": "ImaginaryCTF/ImaginaryCTF-2021-Challenges",
+      "kind": "event-official",
+      "event_or_team": "ImaginaryCTF",
+      "stars": 1,
+      "size_kb": 43251,
+      "license": null,
+      "notes": "Challenges for ImaginaryCTF 2021"
+    },
+    {
+      "repo": "NUSGreyhats/welcome-ctf-2025-public",
+      "kind": "event-official",
+      "event_or_team": "GreyCTF (NUS Greyhats)",
+      "stars": 1,
+      "size_kb": 79960,
+      "license": null,
+      "notes": "Best ctf ever"
+    },
+    {
+      "repo": "polygl0ts/hackmeetings",
+      "kind": "event-official",
+      "event_or_team": "LakeCTF (EPFL polygl0ts)",
+      "stars": 1,
+      "size_kb": 917,
+      "license": null,
+      "notes": "Repo for hosting challenges and various hacks we produce during our meetings"
+    },
+    {
+      "repo": "sigpwny/2024-wicys-crypto-ctf",
+      "kind": "event-official",
+      "event_or_team": "UIUCTF (SIGPwny)",
+      "stars": 1,
+      "size_kb": 5215,
+      "license": null,
+      "notes": "WiCyS @ Illinois 2024 Cryptography CTF"
+    },
+    {
+      "repo": "sigpwny/fallctf-2023-public-chal-repo",
+      "kind": "event-official",
+      "event_or_team": "UIUCTF (SIGPwny)",
+      "stars": 1,
+      "size_kb": 4569,
+      "license": null,
+      "notes": "UIUCTF (SIGPwny) repo"
+    },
+    {
+      "repo": "sigpwny/uiuctf-2018-writeups",
+      "kind": "event-official",
+      "event_or_team": "UIUCTF (SIGPwny)",
+      "stars": 1,
+      "size_kb": 10,
+      "license": null,
+      "notes": "UIUCTF (SIGPwny) repo"
+    },
+    {
+      "repo": "srdnlen/srdnlenctf-2025-speedrun_public",
+      "kind": "event-official",
+      "event_or_team": "Srdnlen CTF (Cagliari)",
+      "stars": 1,
+      "size_kb": 5975,
+      "license": null,
+      "notes": "Source code and documentation for Srdnlen CTF 2025 Finals Speedrun challenges"
+    },
+    {
+      "repo": "uclaacm/ctf-after-dark-f20",
+      "kind": "event-official",
+      "event_or_team": "LA CTF (ACM Cyber UCLA)",
+      "stars": 1,
+      "size_kb": 28364,
+      "license": null,
+      "notes": "Repo for challenges for CTF After Dark Fall 2020"
+    },
+    {
+      "repo": "uclaacm/ctf-after-dark-s22",
+      "kind": "event-official",
+      "event_or_team": "LA CTF (ACM Cyber UCLA)",
+      "stars": 1,
+      "size_kb": 372,
+      "license": null,
+      "notes": "LA CTF (ACM Cyber UCLA) repo"
+    },
+    {
+      "repo": "uclaacm/ctf-after-dark-w22",
+      "kind": "event-official",
+      "event_or_team": "LA CTF (ACM Cyber UCLA)",
+      "stars": 1,
+      "size_kb": 5461,
+      "license": null,
+      "notes": "ykno"
+    },
+    {
+      "repo": "UofTCTF/intro-binexp-workshop-challenges",
+      "kind": "event-official",
+      "event_or_team": "UofTCTF",
+      "stars": 1,
+      "size_kb": 2641,
+      "license": null,
+      "notes": "meow"
+    },
+    {
+      "repo": "blackb6a/bsides-hk-ctf-2025-challenges-public",
+      "kind": "event-official",
+      "event_or_team": "HKCERT CTF (black bauhinia)",
+      "stars": 0,
+      "size_kb": 245,
+      "license": null,
+      "notes": "HKCERT CTF (black bauhinia) repo"
+    },
+    {
+      "repo": "dicegang/tsg-ctf-2024",
+      "kind": "event-official",
+      "event_or_team": "DiceCTF (DiceGang)",
+      "stars": 0,
+      "size_kb": 18,
+      "license": null,
+      "notes": "TSG CTF 2024 writeups"
+    },
+    {
+      "repo": "hitconctf/ctf2015.hitcon.org",
+      "kind": "event-official",
+      "event_or_team": "HITCON CTF",
+      "stars": 0,
+      "size_kb": 448,
+      "license": null,
+      "notes": "HITCON CTF repo"
+    },
+    {
+      "repo": "hitconctf/ctf2016.hitcon.org",
+      "kind": "event-official",
+      "event_or_team": "HITCON CTF",
+      "stars": 0,
+      "size_kb": 460,
+      "license": null,
+      "notes": "HITCON CTF repo"
+    },
+    {
+      "repo": "hitconctf/ctf2017.hitcon.org",
+      "kind": "event-official",
+      "event_or_team": "HITCON CTF",
+      "stars": 0,
+      "size_kb": 754,
+      "license": null,
+      "notes": "HITCON CTF repo"
+    },
+    {
+      "repo": "hitconctf/ctf2018.hitcon.org",
+      "kind": "event-official",
+      "event_or_team": "HITCON CTF",
+      "stars": 0,
+      "size_kb": 836,
+      "license": null,
+      "notes": "HITCON CTF repo"
+    },
+    {
+      "repo": "hitconctf/ctf2021.hitcon.org",
+      "kind": "event-official",
+      "event_or_team": "HITCON CTF",
+      "stars": 0,
+      "size_kb": 1131,
+      "license": null,
+      "notes": "HITCON CTF repo"
+    },
+    {
+      "repo": "hitconctf/ctf2024.hitcon.org",
+      "kind": "event-official",
+      "event_or_team": "HITCON CTF",
+      "stars": 0,
+      "size_kb": 19433,
+      "license": null,
+      "notes": "HITCON CTF repo"
+    },
+    {
+      "repo": "hitconctf/ctf2026.hitcon.org",
+      "kind": "event-official",
+      "event_or_team": "HITCON CTF",
+      "stars": 0,
+      "size_kb": 201,
+      "license": null,
+      "notes": "HITCON CTF repo"
+    },
+    {
+      "repo": "idekctf/hsctf8-writeups",
+      "kind": "event-official",
+      "event_or_team": "idekCTF",
+      "stars": 0,
+      "size_kb": 31,
+      "license": null,
+      "notes": "Most of the writeups from hsctf8 (2021)"
+    },
+    {
+      "repo": "idekctf/litctf-writeups",
+      "kind": "event-official",
+      "event_or_team": "idekCTF",
+      "stars": 0,
+      "size_kb": 9,
+      "license": null,
+      "notes": "idekCTF repo"
+    },
+    {
+      "repo": "idekctf/redpwnCTF-writeups",
+      "kind": "event-official",
+      "event_or_team": "idekCTF",
+      "stars": 0,
+      "size_kb": 33,
+      "license": null,
+      "notes": "Some of the writeups from redpwnCTF (2021)"
+    },
+    {
+      "repo": "justcatthefish/agh-ctf-2019",
+      "kind": "event-official",
+      "event_or_team": "justCTF",
+      "stars": 0,
+      "size_kb": 2437,
+      "license": "MIT",
+      "notes": "CTF event organized for AGH university, by jCTF and Telephoners"
+    },
+    {
+      "repo": "kitctf/gpnctf-21",
+      "kind": "event-official",
+      "event_or_team": "GPN CTF / KITCTFCTF (KIT)",
+      "stars": 0,
+      "size_kb": 146682,
+      "license": null,
+      "notes": "GPN CTF / KITCTFCTF (KIT) repo"
+    },
+    {
+      "repo": "kitctf/gpnctf-22",
+      "kind": "event-official",
+      "event_or_team": "GPN CTF / KITCTFCTF (KIT)",
+      "stars": 0,
+      "size_kb": 327774,
+      "license": null,
+      "notes": "Archive of GPN CTF 2024 (held at GPN22)."
+    },
+    {
+      "repo": "kitctf/gpnctf-23",
+      "kind": "event-official",
+      "event_or_team": "GPN CTF / KITCTFCTF (KIT)",
+      "stars": 0,
+      "size_kb": 278414,
+      "license": null,
+      "notes": "Archive of GPN CTF 2025 (held at GPN23)."
+    },
+    {
+      "repo": "kitctf/kitctfctf-2022",
+      "kind": "event-official",
+      "event_or_team": "GPN CTF / KITCTFCTF (KIT)",
+      "stars": 0,
+      "size_kb": 29194,
+      "license": null,
+      "notes": "GPN CTF / KITCTFCTF (KIT) repo"
+    },
+    {
+      "repo": "les-amateurs/actf-2024-rctf",
+      "kind": "event-official",
+      "event_or_team": "AmateursCTF",
+      "stars": 0,
+      "size_kb": 873,
+      "license": "BSD-3-Clause",
+      "notes": "AmateursCTF repo"
+    },
+    {
+      "repo": "polygl0ts/lakectf-23-24-public",
+      "kind": "event-official",
+      "event_or_team": "LakeCTF (EPFL polygl0ts)",
+      "stars": 0,
+      "size_kb": 49091,
+      "license": null,
+      "notes": "The challenges for LakeCTF 2023-2024 quals and finals"
+    },
+    {
+      "repo": "polygl0ts/lakectf-24-25-public",
+      "kind": "event-official",
+      "event_or_team": "LakeCTF (EPFL polygl0ts)",
+      "stars": 0,
+      "size_kb": 339669,
+      "license": null,
+      "notes": "The challenges for LakeCTF 2024-2025 quals and finals"
+    },
+    {
+      "repo": "sigpwny/fallctf-2024-public-chal-repo",
+      "kind": "event-official",
+      "event_or_team": "UIUCTF (SIGPwny)",
+      "stars": 0,
+      "size_kb": 37277,
+      "license": null,
+      "notes": "UIUCTF (SIGPwny) repo"
+    },
+    {
+      "repo": "sigpwny/fallctf-2025-public-chal-repo",
+      "kind": "event-official",
+      "event_or_team": "UIUCTF (SIGPwny)",
+      "stars": 0,
+      "size_kb": 17261,
+      "license": null,
+      "notes": "UIUCTF (SIGPwny) repo"
+    },
+    {
+      "repo": "SunshineCTF/Archive",
+      "kind": "event-official",
+      "event_or_team": "SunshineCTF",
+      "stars": 0,
+      "size_kb": 32,
+      "license": "MIT",
+      "notes": "Deployable archive of all past SunshineCTF challenges"
+    },
+    {
+      "repo": "uclaacm/ctf-after-dark-f21",
+      "kind": "event-official",
+      "event_or_team": "LA CTF (ACM Cyber UCLA)",
+      "stars": 0,
+      "size_kb": 109,
+      "license": null,
+      "notes": "LA CTF (ACM Cyber UCLA) repo"
+    },
+    {
+      "repo": "uclaacm/ctf-after-dark-s21",
+      "kind": "event-official",
+      "event_or_team": "LA CTF (ACM Cyber UCLA)",
+      "stars": 0,
+      "size_kb": 105,
+      "license": null,
+      "notes": "Spring CTF After Dark Challenge"
+    },
+    {
+      "repo": "uclaacm/ctf-after-dark-w21",
+      "kind": "event-official",
+      "event_or_team": "LA CTF (ACM Cyber UCLA)",
+      "stars": 0,
+      "size_kb": 5073,
+      "license": null,
+      "notes": "LA CTF (ACM Cyber UCLA) repo"
+    },
+    {
+      "repo": "UMBCCyberDawgs/dawgctf-sp24",
+      "kind": "event-official",
+      "event_or_team": "DawgCTF (UMBC)",
+      "stars": 0,
+      "size_kb": 33105,
+      "license": "MIT",
+      "notes": "This is the official repository for files needed to complete certain challenges for DawgCTF Spring 2024."
+    },
+    {
+      "repo": "UMD-CSEC/Public-Writeups",
+      "kind": "event-official",
+      "event_or_team": "UMDCTF",
+      "stars": 0,
+      "size_kb": 127,
+      "license": null,
+      "notes": "Public writeups from members of UMDCSEC"
+    },
+    {
+      "repo": "zer0pts/Bsides-Ahmedabad-CTF-2021",
+      "kind": "event-official",
+      "event_or_team": "zer0pts CTF",
+      "stars": 0,
+      "size_kb": 14885,
+      "license": null,
+      "notes": "zer0pts CTF repo"
+    },
+    {
+      "repo": "zer0pts/zer0pts-CTF-2021",
+      "kind": "event-official",
+      "event_or_team": "zer0pts CTF",
+      "stars": 0,
+      "size_kb": 30266,
+      "license": null,
+      "notes": "zer0pts CTF repo"
+    },
+    {
+      "repo": "w181496/Web-CTF-Cheatsheet",
+      "kind": "individual",
+      "event_or_team": "w181496",
+      "stars": 3000,
+      "size_kb": 362,
+      "license": null,
+      "notes": "Web CTF CheatSheet \ud83d\udc08"
+    },
+    {
+      "repo": "Dvd848/CTFs",
+      "kind": "individual",
+      "event_or_team": "Dvd848",
+      "stars": 689,
+      "size_kb": 198622,
+      "license": null,
+      "notes": "Writeups for various CTFs"
+    },
+    {
+      "repo": "bl4de/ctf",
+      "kind": "individual",
+      "event_or_team": "bl4de",
+      "stars": 586,
+      "size_kb": 176911,
+      "license": null,
+      "notes": "My CTF journey since 2015. Stats, writeups, code snippets, notes, challenges."
+    },
+    {
+      "repo": "welchbj/ctf",
+      "kind": "individual",
+      "event_or_team": "welchbj",
+      "stars": 237,
+      "size_kb": 35430,
+      "license": "MIT",
+      "notes": "knowledge is power"
+    },
+    {
+      "repo": "rkm0959/Inequality_Solving_with_CVP",
+      "kind": "individual",
+      "event_or_team": "rkm0959 (crypto)",
+      "stars": 149,
+      "size_kb": 60,
+      "license": null,
+      "notes": "CVP \"trick\" for CTF challenges"
+    },
+    {
+      "repo": "mzfr/ctf-writeups",
+      "kind": "individual",
+      "event_or_team": "mzfr",
+      "stars": 127,
+      "size_kb": 53103,
+      "license": null,
+      "notes": "Writeups of Capture The Flag Competitions"
+    },
+    {
+      "repo": "0e85dc6eaf/CTF-Writeups",
+      "kind": "individual",
+      "event_or_team": "0e85dc6eaf",
+      "stars": 105,
+      "size_kb": 207487,
+      "license": "MIT",
+      "notes": "Writeups/solutions"
+    },
+    {
+      "repo": "w181496/CTF",
+      "kind": "individual",
+      "event_or_team": "w181496",
+      "stars": 101,
+      "size_kb": 10216,
+      "license": null,
+      "notes": "My CTF writeups"
+    },
+    {
+      "repo": "mzfr/vulnhub-writeups",
+      "kind": "individual",
+      "event_or_team": "mzfr",
+      "stars": 86,
+      "size_kb": 87982,
+      "license": null,
+      "notes": "Writeups for Vulnhub's boot2root machines that I've done"
+    },
+    {
+      "repo": "rkm0959/CTFWriteups",
+      "kind": "individual",
+      "event_or_team": "rkm0959 (crypto)",
+      "stars": 81,
+      "size_kb": 7061,
+      "license": null,
+      "notes": "Cryptography & CTF Writeups"
+    },
+    {
+      "repo": "mzfr/HackTheBox-writeups",
+      "kind": "individual",
+      "event_or_team": "mzfr",
+      "stars": 62,
+      "size_kb": 18726,
+      "license": null,
+      "notes": "Writeups for all the HTB machines I have done"
+    },
+    {
+      "repo": "zeyu2001/My-CTF-Challenges",
+      "kind": "individual",
+      "event_or_team": "zeyu2001",
+      "stars": 45,
+      "size_kb": 39030,
+      "license": null,
+      "notes": "Challenges I wrote for various CTF competitions"
+    },
+    {
+      "repo": "defund/ctf",
+      "kind": "individual",
+      "event_or_team": "defund (crypto)",
+      "stars": 28,
+      "size_kb": 36783,
+      "license": null,
+      "notes": "Challenge archive"
+    },
+    {
+      "repo": "pberba/ctf-solutions",
+      "kind": "individual",
+      "event_or_team": "pberba",
+      "stars": 26,
+      "size_kb": 21604,
+      "license": null,
+      "notes": "pberba repo"
+    },
+    {
+      "repo": "w181496/My-CTF-Challenges",
+      "kind": "individual",
+      "event_or_team": "w181496",
+      "stars": 22,
+      "size_kb": 160702,
+      "license": null,
+      "notes": "My CTF Challenges"
+    },
+    {
+      "repo": "bl4de/VMs-walkthrough-writeups",
+      "kind": "individual",
+      "event_or_team": "bl4de",
+      "stars": 12,
+      "size_kb": 22979,
+      "license": null,
+      "notes": "My misc VMs walkthrough writeups about boot-to-root machines from VulnHub etc."
+    },
+    {
+      "repo": "zeyu2001/CTFs",
+      "kind": "individual",
+      "event_or_team": "zeyu2001",
+      "stars": 12,
+      "size_kb": 202053,
+      "license": "MIT",
+      "notes": "Here you can find writeups from various CTFs that I've participated in."
+    },
+    {
+      "repo": "rkm0959/my-ctf-challenges",
+      "kind": "individual",
+      "event_or_team": "rkm0959 (crypto)",
+      "stars": 8,
+      "size_kb": 46,
+      "license": null,
+      "notes": "CTF challenges that I made"
+    },
+    {
+      "repo": "tl2cents/CTF-Writeups",
+      "kind": "individual",
+      "event_or_team": "tl2cents (crypto)",
+      "stars": 5,
+      "size_kb": 8353,
+      "license": null,
+      "notes": "Archive writeups or exploits of ctf challenges, mainly crypto and blockchain."
+    },
+    {
+      "repo": "Marven11/CTFDailyLogs",
+      "kind": "individual",
+      "event_or_team": "Marven11",
+      "stars": 3,
+      "size_kb": 19690,
+      "license": null,
+      "notes": "dumping from logseq..."
+    },
+    {
+      "repo": "Myldero/ctf-writeups",
+      "kind": "individual",
+      "event_or_team": "Myldero",
+      "stars": 2,
+      "size_kb": 5830,
+      "license": null,
+      "notes": "Myldero repo"
+    },
+    {
+      "repo": "tl2cents/CTF-Archive",
+      "kind": "individual",
+      "event_or_team": "tl2cents (crypto)",
+      "stars": 1,
+      "size_kb": 12762,
+      "license": null,
+      "notes": "\u8be5\u4ed3\u5e93\u5b58\u653e\u90e8\u5206CTF\u6bd4\u8d5b\u7684\u8d5b\u9898"
+    },
+    {
+      "repo": "tl2cents/Public-CTF-Challenges",
+      "kind": "individual",
+      "event_or_team": "tl2cents (crypto)",
+      "stars": 0,
+      "size_kb": 3480,
+      "license": "MIT",
+      "notes": "The repository archives some of my challenges which are released in CTF competitions."
+    },
+    {
+      "repo": "sajjadium/ctf-archives",
+      "kind": "archive",
+      "event_or_team": "sajjadium CTF archives",
+      "stars": 1644,
+      "size_kb": 40402182,
+      "license": "MIT",
+      "notes": "CTF Archives: Collection of CTF Challenges."
+    },
+    {
+      "repo": "sajjadium/ctf-writeups",
+      "kind": "archive",
+      "event_or_team": "sajjadium CTF archives",
+      "stars": 229,
+      "size_kb": 9381,
+      "license": "MIT",
+      "notes": "CTF Writeups: Collection of CTF \"technical\" writeups by PersianCats."
+    },
+    {
+      "repo": "LosFuzzys/GlacierCTF2022",
+      "kind": "event-official",
+      "event_or_team": "GlacierCTF 2022 (LosFuzzys)",
+      "stars": null,
+      "size_kb": 17756,
+      "license": null,
+      "notes": "Official GlacierCTF 2022 challenges + author solves/writeups"
+    },
+    {
+      "repo": "LosFuzzys/GlacierCTF2023_writeups",
+      "kind": "event-official",
+      "event_or_team": "GlacierCTF 2023 (LosFuzzys)",
+      "stars": null,
+      "size_kb": 45376,
+      "license": null,
+      "notes": "Official GlacierCTF 2023 challenges + author solves/writeups"
+    },
+    {
+      "repo": "LosFuzzys/GlacierCTF2024_writeups",
+      "kind": "event-official",
+      "event_or_team": "GlacierCTF 2024 (LosFuzzys)",
+      "stars": null,
+      "size_kb": 241890,
+      "license": null,
+      "notes": "Official GlacierCTF 2024 challenges + author solves/writeups"
+    },
+    {
+      "repo": "LosFuzzys/GlacierCTF2025_writeups",
+      "kind": "event-official",
+      "event_or_team": "GlacierCTF 2025 (LosFuzzys)",
+      "stars": null,
+      "size_kb": 105196,
+      "license": null,
+      "notes": "Official GlacierCTF 2025 challenges + author solves/writeups"
+    }
+  ],
+  "urls": [
+    "https://ctftime.org/writeups",
+    "https://water-paddler.github.io/",
+    "https://shell-storm.org/"
+  ]
+}

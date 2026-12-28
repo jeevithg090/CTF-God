@@ -1,0 +1,8 @@
+name: Idea or new source
+description: Suggest a feature, a seed repository or another write-up source
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: What would you like, and what would it help you do?
+    validations: { required: true }
